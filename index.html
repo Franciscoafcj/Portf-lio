@@ -1,0 +1,1427 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Francisco_DevOps.exe - Portfólio XP</title>
+    
+    <!-- Meta Tags SEO -->
+    <meta name="description" content="Portfólio interativo de Francisco Junior - Cloud | DevOps | SRE no estilo clássico do Windows XP.">
+    <meta name="keywords" content="DevOps, SRE, Cloud, Windows XP, Retro, Portfólio, Kubernetes, Docker, Terraform">
+    <meta name="author" content="Francisco Junior">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="xp-system-wrapper">
+        <!-- Desktop Environment -->
+        <div class="desktop">
+        
+        <!-- Desktop Shortcuts -->
+        <div class="desktop-icons">
+            <div class="desktop-icon" id="icon-my-computer" onclick="selectIcon(this)" ondblclick="openWindow()">
+                <img src="icons/MyComputer.png" alt="Meu Computador">
+                <div class="desktop-icon-label">Meu Computador</div>
+            </div>
+            
+            <div class="desktop-icon" id="icon-portfolio" onclick="selectIcon(this)" ondblclick="openWindow()">
+                <img src="icons/CommandPrompt.png" alt="Francisco_DevOps.exe">
+                <div class="desktop-icon-label">Francisco_DevOps.exe</div>
+            </div>
+            
+            <div class="desktop-icon" id="icon-trash" onclick="selectIcon(this)" ondblclick="playSystemSound('error')">
+                <img src="icons/recycle.png" alt="Lixeira">
+                <div class="desktop-icon-label">Lixeira</div>
+            </div>
+            
+            <div class="desktop-icon" id="icon-linux" onclick="selectIcon(this)" ondblclick="startDualBoot('linux')">
+                <img src="icons/tux.png" alt="Linux">
+                <div class="desktop-icon-label">Linux</div>
+            </div>
+        </div>
+
+        <!-- Main Window (Francisco_DevOps.exe) -->
+        <div class="window" id="main-window">
+            
+            <!-- Window Titlebar -->
+            <div class="window-titlebar" id="window-titlebar" ondblclick="toggleMaximize()">
+                <div class="window-title">
+                    <img src="icons/CommandPrompt.png" alt="" style="width:16px; height:16px;">
+                    Francisco_DevOps.exe
+                </div>
+                <div class="window-controls">
+                    <button class="win-btn btn-minimize" onclick="minimizeWindow()" title="Minimizar"></button>
+                    <button class="win-btn btn-maximize" onclick="toggleMaximize()" title="Maximizar/Restaurar"></button>
+                    <button class="win-btn btn-close" onclick="closeWindow()" title="Fechar"></button>
+                </div>
+            </div>
+            
+            <!-- File Menu Bar -->
+            <div class="window-menu">
+                <div class="menu-item" onclick="playSystemSound('navigation')"><span>A</span>rquivo</div>
+                <div class="menu-item" onclick="playSystemSound('navigation')"><span>E</span>ditar</div>
+                <div class="menu-item" onclick="playSystemSound('navigation')"><span>E</span>xibir</div>
+                <div class="menu-item" onclick="toggleHelpModal()">A<span>j</span>uda</div>
+            </div>
+            
+            <!-- Window Body -->
+            <div class="window-body">
+                <div class="window-inner">
+                    
+                    <!-- Left Column: Profile Card -->
+                    <div class="profile-panel outset-border">
+                        <!-- Profile Photo Frame -->
+                        <div class="avatar-frame inset-border">
+                            <img src="profile.png" alt="Francisco Junior">
+                        </div>
+                        
+                        <div class="profile-identity">
+                            <h1 class="profile-name">Francisco Junior</h1>
+                            <div class="profile-title">Cloud | DevOps | SRE</div>
+                        </div>
+                        
+                        <!-- Notepad Bio -->
+                        <div class="notepad-panel inset-border">
+                            <div class="notepad-header">
+                                <img src="icons/Notepad.png" alt="">
+                                <span>bio.txt - Bloco de notas</span>
+                            </div>
+                            <div class="notepad-menu">
+                                <div class="notepad-menu-item"><span>A</span>rquivo</div>
+                                <div class="notepad-menu-item"><span>E</span>ditar</div>
+                                <div class="notepad-menu-item"><span>F</span>ormatar</div>
+                                <div class="notepad-menu-item"><span>A</span>juda</div>
+                            </div>
+                            <textarea class="notepad-textarea" spellcheck="false">bio.txt - Bloco de notas
+-------------------------
+Francisco Junior
+Cloud | DevOps | SRE
+
+Engenheiro de Software em formação. Focado em automatizar infraestruturas, orquestrar containers e criar soluções resilientes.
+
+© 2026 Francisco Junior. Todos os direitos reservados.</textarea>
+                        </div>
+                        
+                        <!-- Tech Stack Panel -->
+                        <div class="tech-stack-panel">
+                            <div class="panel-header">Minhas Ferramentas</div>
+                            <div class="tags-grid">
+                                <div class="tech-tag inset-border" title="Linux OS">
+                                    <!-- Linux Logo Icon -->
+                                    <svg viewBox="0 0 16 16" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M8 0a8 8 0 0 0-8 8c0 3.5 2.25 6.4 5.5 7.5.4.1.5-.2.5-.4v-1.4c-2.2.5-2.7-1.1-2.7-1.1-.4-1-1-1.3-1-1.3-.7-.5.1-.5.1-.5.8.1 1.2.8 1.2.8.7 1.2 1.9.9 2.3.7.1-.5.3-.9.5-1.1-1.8-.2-3.6-.9-3.6-4 0-.9.3-1.6.8-2.2-.1-.2-.4-1 .1-2.1 0 0 .7-.2 2.2.8a7.7 7.7 0 0 1 4 0c1.5-1 2.2-.8 2.2-.8.5 1.1.2 1.9.1 2.1.5.6.8 1.3.8 2.2 0 3.1-1.9 3.7-3.7 3.9.3.3.6.8.6 1.6v2.4c0 .2.1.5.6.4A8 8 0 0 0 16 8a8 8 0 0 0-8-8z"/></svg>
+                                    Linux
+                                </div>
+                                <div class="tech-tag inset-border" title="Docker Containerization">
+                                    <!-- Docker Cloud Icon -->
+                                    <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M13.983 11.078h2.119c.102 0 .186-.083.186-.185V8.902c0-.102-.084-.186-.186-.186h-2.119c-.103 0-.186.084-.186.186v1.99c0 .103.083.186.186.186zm-2.95 0h2.118c.103 0 .187-.083.187-.185V8.902c0-.102-.084-.186-.187-.186h-2.118c-.103 0-.186.084-.186.186v1.99c0 .103.083.186.186.186zm-2.935 0h2.119c.102 0 .185-.083.185-.185V8.902c0-.102-.083-.186-.185-.186H8.098c-.102 0-.185.084-.185.186v1.99c0 .103.083.186.185.186zm-2.964 0h2.119c.102 0 .185-.083.185-.185V8.902c0-.102-.083-.186-.185-.186H5.134c-.102 0-.185.084-.185.186v1.99c0 .103.083.186.185.186zm2.964-3.09h2.119c.102 0 .185-.083.185-.185V5.814c0-.103-.083-.186-.185-.186H8.098c-.102 0-.185.083-.185.186v1.99c0 .102.083.185.185.185zm-2.964 0h2.119c.102 0 .185-.083.185-.185V5.814c0-.103-.083-.186-.185-.186H5.134c-.102 0-.185.083-.185.186v1.99c0 .102.083.185.185.185zm5.914 0h2.119c.102 0 .186-.083.186-.185V5.814c0-.103-.084-.186-.186-.186h-2.119c-.103 0-.186.083-.186.186v1.99c0 .102.083.185.186.185zm2.95 0h2.118c.103 0 .187-.083.187-.185V5.814c0-.103-.084-.186-.187-.186h-2.118c-.103 0-.186.083-.186.186v1.99c0 .102.083.185.186.185zm-2.95-3.09h2.118c.103 0 .187-.083.187-.185V2.736c0-.103-.084-.186-.187-.186h-2.118c-.103 0-.186.083-.186.186v1.99c0 .102.083.185.186.185zm-9.878 9.27c0 4.586 3.73 8.302 8.314 8.302 4.107 0 7.532-2.974 8.205-6.885.66 0 1.32-.015 1.98-.015a.434.434 0 00.444-.33c.895-3.14 1.155-4.485-2.025-5.325-.23-.06-.43-.075-.63-.075-.12.015-.224-.045-.254-.15-.478-1.726-1.576-3.047-3.265-3.797-.104-.045-.15-.12-.134-.24.164-.99.074-1.95-.299-2.866a.4.4 0 00-.478-.255c-.716.15-1.388.465-1.999.87-.12.075-.224.06-.314-.045C10.748.868 9.27.148 7.643.028a.465.465 0 00-.493.315c-.477 1.636-.298 3.197.463 4.637.074.135.045.21-.09.285-1.478.78-2.523 1.95-3.12 3.482-.045.105-.12.135-.224.09A4.757 4.757 0 002.395 8.24a.432.432 0 00-.389.285 10.999 10.999 0 00-.671 2.372c-.045.225.134.42.358.42h.388c.075 0 .135-.045.15-.12.358-1.785 1.254-3.212 2.687-4.247.075-.06.15-.045.21.03.357.54.746 1.05 1.163 1.545.06.075.045.165-.015.225-.97.945-1.657 2.086-2.045 3.391-.03.105-.104.135-.209.135H2.47c-.15 0-.254.105-.254.255v1.275c0 .15.104.255.254.255h1.568c.104 0 .179-.045.209-.135.194-.645.478-1.245.85-1.8.06-.09.15-.09.21-.015.343.435.731.84 1.15 1.2a.157.157 0 010 .24c-.732.75-1.27 1.62-1.598 2.61-.03.105-.104.135-.209.135H2.47c-.15 0-.254.105-.254.255v1.275c0 .15.104.255.254.255h1.568c.104 0 .179-.045.209-.135.075-.24.164-.48.269-.705.045-.09.134-.105.194-.03.627.765 1.388 1.365 2.269 1.77.09.045.104.12.06.21-.388.855-.94 1.56-1.642 2.145-.075.06-.075.15-.015.21.284.285.582.555.896.81a.155.155 0 00.224-.015c1.074-1.005 1.895-2.22 2.418-3.6.03-.09.104-.12.194-.075.821.375 1.687.6 2.613.66a.187.187 0 01.18.195v1.98c0 .15.104.255.253.255h1.27c.149 0 .253-.105.253-.255V18.15c0-.12.06-.18.18-.165.955.12 1.91.075 2.837-.135.09-.03.15.015.194.09.522 1.05 1.254 1.95 2.18 2.67.074.06.164.045.224-.03.298-.33.582-.675.85-1.02a.172.172 0 00-.03-.24c-.88-1.005-1.463-2.19-1.732-3.51-.03-.105.015-.165.12-.18 1.134-.15 2.224-.555 3.194-1.185.09-.06.164-.03.209.06.328.675.761 1.29 1.284 1.83.06.06.15.06.209 0 .388-.375.746-.78 1.075-1.2a.157.157 0 00-.03-.24c-.896-.795-1.567-1.755-1.999-2.835-.045-.105 0-.165.1-.18 1.254-.255 2.418-.84 3.418-1.68.075-.06.164-.045.21.03.298.435.642.84.985 1.215.06.075.15.075.209.015.373-.39.731-.81 1.045-1.245a.172.172 0 00-.03-.24c-.776-.66-1.403-1.455-1.85-2.355-.045-.09-.015-.165.09-.195 1.164-.315 2.24-.885 3.164-1.68.075-.06.164-.045.209.03.299.435.627.84.97 1.215.06.075.15.075.209.015.388-.39.746-.81 1.06-1.245a.183.183 0 00-.03-.255c-.716-.585-1.313-1.29-1.761-2.1-.045-.09 0-.165.09-.18.985-.24 1.91-.66 2.747-1.23.09-.06.164-.03.209.06.298.54.657 1.035 1.03 1.5.06.09.15.09.21.015.358-.42.686-.87.97-1.335a.184.184 0 00-.045-.255c-.537-.51-1.015-1.095-1.388-1.755z"/></svg>
+                                    Docker
+                                </div>
+                                <div class="tech-tag inset-border" title="Kubernetes Orchestration">
+                                    <!-- K8s Wheel Icon -->
+                                    <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M12 0L2.3 4v16L12 24l9.7-4V4L12 0zm7.7 5.7L13 9v6l6.7 3.3V5.7zm-2 1.3v8.6l-4.7-2.3V7.7l4.7-2.3zM4.3 5.7L11 9v6l-6.7 3.3V5.7zm2 1.3v8.6l4.7-2.3V7.7L6.3 7zm5.7-4.4L18 5.7 12 8.7 6 5.7l6-3.1z"/></svg>
+                                    Kubernetes
+                                </div>
+                                <div class="tech-tag inset-border" title="Terraform IaC">
+                                    <!-- Terraform Block Icon -->
+                                    <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M14.6 0H1.6c-.9 0-1.6.7-1.6 1.6v20.8C0 23.3.7 24 1.6 24h13c.9 0 1.6-.7 1.6-1.6V1.6c0-.9-.7-1.6-1.6-1.6zm-2 2H10v6h2.6V2zm-4.6 0H5.4v6h2.6V2zM12.6 10H10v6h2.6v-6zm-4.6 0H5.4v6h2.6v-6zm4.6 8H10v4h2.6v-4zM8 18H5.4v4H8v-4zm14.4-18H17v8h5.4c.9 0 1.6-.7 1.6-1.6V1.6c0-.9-.7-1.6-1.6-1.6zm-2 2v4H19V2h1.4zM22.4 10H17v8h5.4c.9 0 1.6-.7 1.6-1.6v-4.8c0-.9-.7-1.6-1.6-1.6zm-2 2v4H19v-4h1.4zM22.4 20H17v4h5.4c.9 0 1.6-.7 1.6-1.6v-.8c0-.9-.7-1.6-1.6-1.6zm-2 2v-1.4H19V22h1.4z"/></svg>
+                                    Terraform
+                                </div>
+                                <div class="tech-tag inset-border" title="PowerShell Scripting">
+                                    <!-- Terminal Shell Icon -->
+                                    <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M2.3 4h19.4C22.9 4 24 5.1 24 6.3v11.4c0 1.2-1.1 2.3-2.3 2.3H2.3C1.1 20 0 18.9 0 17.7V6.3C0 5.1 1.1 4 2.3 4zm5.5 8L4 9.2v1.5L6.5 12 4 13.3v1.5L7.8 12zm8.4 2H9.3v1.5h6.9V14z"/></svg>
+                                    PowerShell
+                                </div>
+                                <div class="tech-tag inset-border" title="AWS & Azure Clouds">
+                                    <!-- Cloud Base Icon -->
+                                    <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M19.35 10.04A7.49 7.49 0 0 0 12 4C9.11 4 6.6 5.64 5.35 8.04A5.994 5.994 0 0 0 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96z"/></svg>
+                                    AWS / Azure
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Right Column: Navigation & Project folders -->
+                    <div class="links-panel">
+                        
+                        <!-- Projects Group -->
+                        <div class="section-group">
+                            <div class="section-title outset-border">
+                                <img src="icons/FolderClosed.png" alt="" style="width:16px; height:16px;">
+                                Projetos DevOps & Automatizações
+                            </div>
+                            <div class="grid-links">
+                                <!-- Project 1 -->
+                                <a href="https://github.com/Franciscoafcj/ad-user-creator-main" target="_blank" class="xp-btn-link outset-border" onclick="playSystemSound('click')">
+                                    <img src="icons/FolderClosed.png" alt="" style="width:24px; height:24px;">
+                                    <div class="btn-details">
+                                        <div>AD User Creator (Full-Stack)</div>
+                                        <div class="btn-subtitle">Gestão de AD via PowerShell e interface Web JS.</div>
+                                    </div>
+                                </a>
+                                
+                                <!-- Project 2 -->
+                                <a href="https://github.com/Franciscoafcj/terraform-azure-dev-environment" target="_blank" class="xp-btn-link outset-border" onclick="playSystemSound('click')">
+                                    <img src="icons/NetworkConnections.png" alt="" style="width:24px; height:24px;">
+                                    <div class="btn-details">
+                                        <div>Terraform Azure Dev Env</div>
+                                        <div class="btn-subtitle">IaC para provisionamento automático de VM Linux & Docker na Azure.</div>
+                                    </div>
+                                </a>
+                                
+                                <!-- Project 3 -->
+                                <a href="https://github.com/Franciscoafcj/PROJETO-kubernetes-1" target="_blank" class="xp-btn-link outset-border" onclick="playSystemSound('click')">
+                                    <img src="icons/SystemProperties.png" alt="" style="width:24px; height:24px;">
+                                    <div class="btn-details">
+                                        <div>Cluster Kubernetes</div>
+                                        <div class="btn-subtitle">Manifestos estruturados K8s para orquestração de microsserviços.</div>
+                                    </div>
+                                </a>
+                                
+                                <!-- Project 4 -->
+                                <a href="https://github.com/Franciscoafcj/AD-Monitor-Blocked-Users" target="_blank" class="xp-btn-link outset-border" onclick="playSystemSound('click')">
+                                    <img src="icons/CommandPrompt.png" alt="" style="width:24px; height:24px;">
+                                    <div class="btn-details">
+                                        <div>AD Lockout Monitor</div>
+                                        <div class="btn-subtitle">Script PowerShell assíncrono e monitoramento ativo de bloqueios.</div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <!-- Contact Links Group -->
+                        <div class="section-group">
+                            <div class="section-title outset-border">
+                                <img src="icons/NetworkConnections.png" alt="" style="width:16px; height:16px;">
+                                Canais de Contato / Conexões
+                            </div>
+                            <div class="grid-links">
+                                <!-- LinkedIn -->
+                                <a href="https://www.linkedin.com/in/franciscoafcj/" target="_blank" class="xp-btn-link outset-border" onclick="playSystemSound('click')">
+                                    <!-- LinkedIn Pixel Icon -->
+                                    <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <rect x="2" y="2" width="28" height="28" rx="3" fill="#0077b5"/>
+                                        <rect x="7" y="11" width="5" height="14" fill="#ffffff"/>
+                                        <circle cx="9.5" cy="6.5" r="3" fill="#ffffff"/>
+                                        <path d="M15,11 L15,25 L20,25 L20,18 C20,15 22,14 23.5,15.5 C24.5,16.5 24.5,18 24.5,19 L24.5,25 L29.5,25 L29.5,16 C29.5,12.5 27.5,11 24.5,11 C22.5,11 21,12 20,13 L20,11 Z" fill="#ffffff"/>
+                                    </svg>
+                                    <div class="btn-details">
+                                        <div>LinkedIn</div>
+                                        <div class="btn-subtitle">Conecte-se profissionalmente no meu perfil.</div>
+                                    </div>
+                                </a>
+                                
+                                <!-- GitHub -->
+                                <a href="https://github.com/Franciscoafcj" target="_blank" class="xp-btn-link outset-border" onclick="playSystemSound('click')">
+                                    <!-- GitHub Pixel Icon -->
+                                    <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <rect x="2" y="2" width="28" height="28" rx="14" fill="#24292e"/>
+                                        <path d="M16,5 C9.9,5 5,9.9 5,16 C5,20.9 8.2,25 12.6,26.5 C13.1,26.6 13.3,26.3 13.3,26 C13.3,25.7 13.3,25 13.3,24.1 C10.2,24.8 9.6,22.8 9.6,22.8 C9.1,21.5 8.3,21.2 8.3,21.2 C7.3,20.5 8.4,20.5 8.4,20.5 C9.5,20.6 10.1,21.6 10.1,21.6 C11.1,23.3 12.7,22.8 13.3,22.5 C13.4,21.8 13.7,21.3 14,21 C11.5,20.7 8.9,19.7 8.9,15.4 C8.9,14.2 9.3,13.2 10.1,12.4 C10,12.1 9.6,11 10.2,9.6 C10.2,9.6 11.1,9.3 13.2,10.7 C14.1,10.5 15,10.4 16,10.4 C17,10.4 17.9,10.5 18.8,10.7 C20.9,9.3 21.8,9.6 21.8,9.6 C22.4,11 22,12.1 21.9,12.4 C22.7,13.2 23.1,14.2 23.1,15.4 C23.1,19.8 20.5,20.7 18,21 C18.4,21.3 18.7,22 18.7,23 C18.7,24.4 18.7,25.6 18.7,26 C18.7,26.3 18.9,26.6 19.4,26.5 C23.8,25 27,20.9 27,16 C27,9.9 22.1,5 16,5 Z" fill="#ffffff"/>
+                                    </svg>
+                                    <div class="btn-details">
+                                        <div>GitHub</div>
+                                        <div class="btn-subtitle">Veja meus repositórios de código e infraestrutura.</div>
+                                    </div>
+                                </a>
+                                
+                                <!-- Email -->
+                                <a href="mailto:franciscoafcj@gmail.com" class="xp-btn-link outset-border" onclick="playSystemSound('click')">
+                                    <!-- Email Pixel Icon -->
+                                    <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <rect x="2" y="6" width="28" height="20" rx="2" fill="#ffe070" stroke="#8c6a08" stroke-width="2"/>
+                                        <path d="M3,7 L16,17 L29,7" stroke="#8c6a08" stroke-width="2" fill="none"/>
+                                        <line x1="3" y1="25" x2="12" y2="16" stroke="#8c6a08" stroke-width="2"/>
+                                        <line x1="29" y1="25" x2="20" y2="16" stroke="#8c6a08" stroke-width="2"/>
+                                    </svg>
+                                    <div class="btn-details">
+                                        <div>franciscoafcj@gmail.com</div>
+                                        <div class="btn-subtitle">Envie uma mensagem direta por e-mail.</div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+
+        <!-- Start Menu Popup -->
+        <div class="start-menu" id="start-menu">
+            <div class="start-menu-header">
+                <div class="start-menu-avatar">
+                    <img src="profile.png" alt="Francisco Junior">
+                </div>
+                <div class="start-menu-user">Francisco Junior (SRE)</div>
+            </div>
+            
+            <div class="start-menu-body">
+                <div class="start-menu-left">
+                    <div class="start-menu-left-title">Programas Frequentes</div>
+                    
+                    <a class="start-menu-item" onclick="openWindow(); toggleStartMenu()">
+                        <img src="icons/CommandPrompt.png" alt="" style="width:18px; height:18px;">
+                        <span>Francisco_DevOps.exe</span>
+                    </a>
+                    
+                    <a class="start-menu-item" onclick="focusNotepad(); toggleStartMenu()">
+                        <img src="icons/Notepad.png" alt="" style="width:18px; height:18px;">
+                        <span>Bloco de Notas (bio.txt)</span>
+                    </a>
+                    
+                    <a href="https://github.com/Franciscoafcj?tab=repositories" target="_blank" class="start-menu-item">
+                        <!-- We keep GitHub vector icon as it's official and sharp -->
+                        <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:18px; height:18px; display:inline-block; vertical-align:middle; margin-right:4px;">
+                            <rect x="2" y="2" width="28" height="28" rx="14" fill="#000"/>
+                            <path d="M16,5 C9.9,5 5,9.9 5,16 C5,20.9 8.2,25 12.6,26.5 C13.1,26.6 13.3,26.3 13.3,26 C13.3,25.7 13.3,25 13.3,24.1 C10.2,24.8 9.6,22.8 9.6,22.8 C9.1,21.5 8.3,21.2 8.3,21.2 C7.3,20.5 8.4,20.5 8.4,20.5 C9.5,20.6 10.1,21.6 10.1,21.6 C11.1,23.3 12.7,22.8 13.3,22.5 C13.4,21.8 13.7,21.3 14,21 C11.5,20.7 8.9,19.7 8.9,15.4 C8.9,14.2 9.3,13.2 10.1,12.4 C10,12.1 9.6,11 10.2,9.6 C10.2,9.6 11.1,9.3 13.2,10.7 C14.1,10.5 15,10.4 16,10.4 C17,10.4 17.9,10.5 18.8,10.7 C20.9,9.3 21.8,9.6 21.8,9.6 C22.4,11 22,12.1 21.9,12.4 C22.7,13.2 23.1,14.2 23.1,15.4 C23.1,19.8 20.5,20.7 18,21 C18.4,21.3 18.7,22 18.7,23 C18.7,24.4 18.7,25.6 18.7,26 C18.7,26.3 18.9,26.6 19.4,26.5 C23.8,25 27,20.9 27,16 C27,9.9 22.1,5 16,5 Z" fill="#ffffff"/>
+                        </svg>
+                        <span>GitHub Repositories</span>
+                    </a>
+                </div>
+                
+                <div class="start-menu-right">
+                    <a href="#" onclick="openWindow(); toggleStartMenu()" class="start-menu-right-item">
+                        <img src="icons/MyDocuments.png" alt="" style="width:16px; height:16px;">
+                        Meus Documentos
+                    </a>
+                    
+                    <a href="https://www.linkedin.com/in/franciscoafcj/" target="_blank" class="start-menu-right-item">
+                        <img src="icons/ControlPanel.png" alt="" style="width:16px; height:16px;">
+                        Painel de Controle
+                    </a>
+                    
+                    <a href="#" onclick="toggleHelpModal(); toggleStartMenu()" class="start-menu-right-item">
+                        <img src="icons/HelpandSupport.png" alt="" style="width:16px; height:16px;">
+                        Ajuda e Suporte
+                    </a>
+                </div>
+            </div>
+            
+            <div class="start-menu-footer">
+                <button class="start-footer-btn" onclick="shutdownSystem()">
+                    <img src="icons/Logout.png" alt="" style="width:16px; height:16px;">
+                    Fazer Logoff
+                </button>
+                <button class="start-footer-btn" onclick="shutdownSystem()">
+                    <img src="icons/Shutdown.png" alt="" style="width:16px; height:16px;">
+                    Desligar
+                </button>
+            </div>
+        </div>
+
+        <!-- Taskbar -->
+        <div class="taskbar">
+            <!-- Start button -->
+            <button class="start-btn" id="start-btn" onclick="toggleStartMenu()">
+                <!-- Windows XP flag representation -->
+                <svg class="start-logo" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Red piece -->
+                    <path d="M2,4 Q7,2 11,5 L11,14 Q7,11 2,13 Z" fill="#ca3713"/>
+                    <!-- Green piece -->
+                    <path d="M13,5 Q17,2 22,4 L22,13 Q17,11 13,14 Z" fill="#5eaf5e"/>
+                    <!-- Blue piece -->
+                    <path d="M2,14 Q7,12 11,15 L11,23 Q7,20 2,22 Z" fill="#0f3db4"/>
+                    <!-- Yellow piece -->
+                    <path d="M13,15 Q17,12 22,14 L22,22 Q17,20 13,23 Z" fill="#ffe070"/>
+                </svg>
+                start
+            </button>
+            
+            <!-- Active Tasks running tabs -->
+            <div class="taskbar-tasks">
+                <button class="taskbar-tab active" id="taskbar-tab-window" onclick="toggleMinimizeFromTaskbar()">
+                    <img src="icons/CommandPrompt.png" alt="" style="width:14px; height:14px;">
+                    <span>Francisco_DevOps.exe</span>
+                </button>
+            </div>
+            
+            <!-- System Tray -->
+            <div class="system-tray">
+                <div class="tray-icons">
+                    <img class="tray-icon" src="icons/NetworkConnections.png" alt="" title="Conexão de Rede Local" style="width:14px; height:14px;">
+                    <img class="tray-icon" id="tray-audio-toggle" src="icons/Volume.png" alt="" onclick="toggleAudioMute()" title="Sons do Sistema" style="width:14px; height:14px;">
+                </div>
+                <!-- Time clock -->
+                <div class="clock" id="tray-clock">18:00</div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Help Dialog Modal -->
+    <div id="help-modal" class="window" style="display:none; position: fixed; top: 25%; left: 30%; width: 350px; z-index: 200;">
+        <div class="window-titlebar">
+            <div class="window-title">
+                <img src="icons/HelpandSupport.png" alt="" style="width:16px; height:16px;">
+                Ajuda do Sistema
+            </div>
+            <div class="window-controls">
+                <button class="win-btn btn-close" onclick="toggleHelpModal()"></button>
+            </div>
+        </div>
+        <div class="window-body" style="background: #ece9d8; padding: 15px;">
+            <p style="font-size:12px; margin-bottom: 10px; font-weight:bold;">Bem-vindo ao Portfólio XP!</p>
+            <p style="margin-bottom: 8px;">Dicas de Uso:</p>
+            <ul style="margin-left: 15px; margin-bottom: 15px; line-height: 1.4;">
+                <li>Arraste a janela <b>Francisco_DevOps.exe</b> clicando na barra azul.</li>
+                <li>Clique no console CMD e digite <b>help</b> para ver comandos secretos!</li>
+                <li>Dê um duplo clique nos ícones do Desktop para reabrir janelas fechadas.</li>
+                <li>Use o menu <b>Iniciar</b> para navegar em links diretos.</li>
+            </ul>
+            <button class="outset-border" onclick="toggleHelpModal()" style="padding: 4px 15px; display:block; margin: 0 auto; background:#ece9d8; cursor:pointer; font-weight:bold;">Fechar</button>
+        </div>
+    </div>
+    </div> <!-- end of xp-system-wrapper -->
+
+    <!-- Boot Screen Wrapper -->
+    <div id="boot-screen-wrapper" style="display: none;">
+        <!-- GRUB Bootloader Menu -->
+        <div id="grub-screen" style="display: none;">
+            <div class="grub-title">GNU GRUB  version 2.06</div>
+            <div class="grub-help">
+                Use the &uparrow; and &downarrow; keys to select which entry is highlighted.<br>
+                Press enter to boot the selected OS, 'e' to edit the commands before booting<br>
+                or 'c' for a command-line.
+            </div>
+            <div class="grub-menu-box inset-border">
+                <div class="grub-menu-item selected" id="grub-opt-linux">* Artix Linux (Sway WM)</div>
+                <div class="grub-menu-item" id="grub-opt-win">&nbsp;&nbsp;Windows XP Professional (Luna Blue)</div>
+            </div>
+            <div class="grub-footer">
+                The highlighted entry will be executed automatically in <span id="grub-countdown">3</span>s.
+            </div>
+        </div>
+
+        <!-- systemd Boot Console Output -->
+        <div id="boot-console" style="display: none;">
+            <div class="console-lines" id="console-lines-container"></div>
+        </div>
+
+        <!-- Windows XP Loading Screen -->
+        <div id="xp-loading-screen" style="display: none;">
+            <div class="xp-loading-container">
+                <!-- Retro Flag Logo -->
+                <svg class="xp-logo-flag" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M2,4 Q7,2 11,5 L11,14 Q7,11 2,13 Z" fill="#ca3713"/>
+                    <path d="M13,5 Q17,2 22,4 L22,13 Q17,11 13,14 Z" fill="#5eaf5e"/>
+                    <path d="M2,14 Q7,12 11,15 L11,23 Q7,20 2,22 Z" fill="#0f3db4"/>
+                    <path d="M13,15 Q17,12 22,14 L22,22 Q17,20 13,23 Z" fill="#ffe070"/>
+                </svg>
+                <div class="xp-loading-title">Microsoft Windows<span>XP</span></div>
+                <div class="xp-loading-bar inset-border">
+                    <div class="xp-loading-progress" id="xp-loading-progress-bar">
+                        <div class="xp-progress-block"></div>
+                        <div class="xp-progress-block"></div>
+                        <div class="xp-progress-block"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Linux Tiling Desktop Environment Wrapper -->
+    <div id="linux-desktop-wrapper" style="display: none;">
+        
+        <!-- Polybar Status Bar -->
+        <div class="polybar">
+            <div class="polybar-left">
+                <span class="polybar-ws">[N]</span>
+                <span class="polybar-ws active">1</span>
+                <span class="polybar-ws">2</span>
+                <span class="polybar-item separator">|</span>
+                <span class="polybar-item font-green">screen_record o</span>
+            </div>
+            <div class="polybar-center">
+                <span class="polybar-stat"><span class="font-cyan">CPU</span> 18.8%</span>
+                <span class="polybar-stat separator">|</span>
+                <span class="polybar-stat font-pink">67°C</span>
+                <span class="polybar-stat separator">|</span>
+                <span class="polybar-stat"><span class="font-cyan">MEM</span> 47.2%</span>
+                <span class="polybar-stat separator">|</span>
+                <span class="polybar-stat"><span class="font-cyan">DISK</span> 17.6%</span>
+                <span class="polybar-stat separator">|</span>
+                <span class="polybar-stat font-yellow">1*</span>
+                <span class="polybar-stat separator">|</span>
+                <span class="polybar-stat font-green">100%</span>
+                <span class="polybar-stat separator">|</span>
+                <span class="polybar-stat font-cyan">156 KiB/s &darr;</span>
+                <span class="polybar-stat separator">|</span>
+                <span class="polybar-stat font-cyan">156 KiB/s &uarr;</span>
+                <span class="polybar-stat separator">|</span>
+                <span class="polybar-stat">[1]</span>
+            </div>
+            <div class="polybar-right">
+                <span class="polybar-item font-pink">VOL 44%</span>
+                <span class="polybar-item separator">|</span>
+                <span class="polybar-item font-green">BAT 99%</span>
+                <span class="polybar-item separator">|</span>
+                <span class="polybar-clock" id="linux-clock">11:50:54 PM</span>
+                <span class="polybar-item separator">|</span>
+                <span class="polybar-date" id="linux-date">Sat 06/06/26</span>
+            </div>
+        </div>
+
+        <!-- Sway WM Workspace Grid -->
+        <div class="linux-workspace">
+            
+            <!-- Column 1: Terminal, Brain, Sensors, Player -->
+            <div class="linux-col col-1">
+                
+                <!-- Tile 1: Terminal Console -->
+                <div class="linux-tile flex-fill">
+                    <div class="tile-header">Terminal Console - francisco@artix:~</div>
+                    <div class="tile-body terminal-body" onclick="focusLinuxTerminal()">
+                        <div class="terminal-history" id="linux-terminal-history">
+                            <span class="terminal-log">gsr info: gsr_kms_client_init: setting up connection to /usr/bin/gsr-kms-server</span><br>
+                            <span class="terminal-log">gsr info: gsr_kms_client_init: waiting for server to connect</span><br>
+                            <span class="terminal-log">kms server info: connecting to the client</span><br>
+                            <span class="terminal-log">gsr info: gsr_kms_client_init: successful!</span><br>
+                            <span class="terminal-log">gsr info: using socketpair</span><br>
+                            <span class="terminal-log">gsr info: using h264 encoder</span><br>
+                            <span class="terminal-log font-pink">[libx264 @ 0x559b54b4e900] profile High - 1 ref - deblock=1:-1:-1</span><br>
+                            <span class="terminal-log">update fps: 60, damage fps: 60</span><br>
+                        </div>
+                        <div class="terminal-input-line">
+                            <span class="terminal-prompt">francisco ~ ($)</span>
+                            <input type="text" id="linux-terminal-input" class="terminal-input" autocomplete="off" spellcheck="false" onkeydown="handleLinuxTerminalKey(event)">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tile 2: Prefrontal Cortex (Brain ASCII) -->
+                <div class="linux-tile">
+                    <div class="tile-header">[Prefrontal cortex]</div>
+                    <div class="tile-body ascii-body font-pink text-center">
+<pre class="ascii-brain">
+        _----~~----_
+       /            \
+     /   _..---.._   \
+    /  .'  _..._  '.  \
+   |  /  .'     '.  \  |
+   | |  /   _._   \  | |
+   | | |   /   \   | | |
+   | | |  |     |  | | |
+   | |  \  \___/  /  | |
+    \  '.  '---'  .'  /
+     \   `'-...-'`   /
+       '-------------'
+</pre>
+                    </div>
+                </div>
+
+                <!-- Tile 3: Somatosensory Cortex (Hardware Temps) -->
+                <div class="linux-tile">
+                    <div class="tile-header">[Somatosensory Cortex]</div>
+                    <div class="tile-body scroll-y font-pink font-mono" style="max-height: 120px;">
+                        <div class="sensor-row"><span>ACPITZ_TEMP1</span><span class="font-yellow">66°C</span></div>
+                        <div class="sensor-row"><span>ACPITZ_TEMP2</span><span class="font-green">27°C</span></div>
+                        <div class="sensor-row"><span>CORETEMP_CORE_0</span><span class="font-yellow">63°C</span></div>
+                        <div class="sensor-row"><span>CORETEMP_CORE_1</span><span class="font-green">52°C</span></div>
+                        <div class="sensor-row"><span>CORETEMP_CORE_2</span><span class="font-green">51°C</span></div>
+                        <div class="sensor-row"><span>CORETEMP_CORE_3</span><span class="font-green">55°C</span></div>
+                        <div class="sensor-row"><span>CORETEMP_CORE_4</span><span class="font-green">53°C</span></div>
+                        <div class="sensor-row"><span>CORETEMP_CORE_5</span><span class="font-yellow">58°C</span></div>
+                        <div class="sensor-row"><span>CORETEMP_PACKAGE_ID_0</span><span class="font-yellow">63°C</span></div>
+                        <div class="sensor-row"><span>MT7921_PHY0_TEMP1</span><span class="font-green">42°C</span></div>
+                    </div>
+                </div>
+
+                <!-- Tile 4: Vosza Media Player -->
+                <div class="linux-tile">
+                    <div class="tile-header">Vosza Music Player</div>
+                    <div class="tile-body media-body">
+                        <div class="media-art inset-border">
+                            <div class="vinyl-record" id="vinyl-rec"></div>
+                            <span class="media-title">Vosza Synth</span>
+                        </div>
+                        <div class="media-info">
+                            <div class="track-title font-pink">Renastered Vers</div>
+                            <div class="track-artist">VOSZA</div>
+                            <div class="media-controls">
+                                <button class="media-btn font-green" onclick="playMusicSynth()">&#9658; Play</button>
+                                <button class="media-btn font-pink" onclick="stopMusicSynth()">&#9632; Stop</button>
+                            </div>
+                            <div class="media-progress-bar">
+                                <div class="media-progress" id="media-progress-inner"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Column 2: Face ASCII, Resources, Network -->
+            <div class="linux-col col-2">
+                
+                <!-- Tile 5: Visual Cortex (ASCII Face) -->
+                <div class="linux-tile flex-fill">
+                    <div class="tile-header">[Visual cortex]</div>
+                    <div class="tile-body ascii-body font-cyan text-center">
+<pre class="ascii-face">
+     .--------------------------------------.
+    /  .-..-..-..-..-..-..-..-..-..-..-..-.  \
+   |  /   \   \   \   \   \   \   \   \   \ \  |
+   | |     |   |   |   |   |   |   |   |   | | |
+   | |     |   |   |   |   |   |   |   |   | | |
+   |  \   /   /   /   /   /   /   /   /   / /  |
+    \  '-''-''-''-''-''-''-''-''-''-''-''-'  /
+     '--------------------------------------'
+</pre>
+                    </div>
+                </div>
+
+                <!-- Tile 6: Hippocampus (Resource usage bars) -->
+                <div class="linux-tile">
+                    <div class="tile-header">[Hippocampus] - Resources</div>
+                    <div class="tile-body font-mono">
+                        <div class="res-bar-container">
+                            <div class="res-bar-label">Memory</div>
+                            <div class="res-bar inset-border">
+                                <div class="res-progress font-cyan" style="width: 46.8%;">46.8% (7.19/15.34 GiB)</div>
+                            </div>
+                        </div>
+                        <div class="res-bar-container">
+                            <div class="res-bar-label">Swap</div>
+                            <div class="res-bar inset-border">
+                                <div class="res-progress font-pink" style="width: 0%;">0.0% (0.00/16.00 GiB)</div>
+                            </div>
+                        </div>
+                        <div class="res-bar-container">
+                            <div class="res-bar-label">Storage (/)</div>
+                            <div class="res-bar inset-border">
+                                <div class="res-progress font-green" style="width: 17.6%;">17.6% (79.52/451.65 GiB)</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tile 7: Device Network wlan0 -->
+                <div class="linux-tile">
+                    <div class="tile-header">DEVICE: wlan0</div>
+                    <div class="tile-body font-mono font-cyan">
+                        <div class="sensor-row"><span class="font-green">[UP] [UP]</span><span>WiFi Connected</span></div>
+                        <div class="sensor-row"><span>IP:</span><span>192.168.1.3/24</span></div>
+                        <div class="sensor-row"><span>Gateway:</span><span>192.168.1.1</span></div>
+                        <div class="sensor-row"><span>DNS:</span><span>8.8.8.8</span></div>
+                        <div class="sensor-row"><span>Speed:</span><span>&darr; 80 Mbps  &uarr; 30 Mbps</span></div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Column 3: Neofetch, CV Resume, Bluetooth, Control -->
+            <div class="linux-col col-3">
+                
+                <!-- Tile 8: System Info (Neofetch) -->
+                <div class="linux-tile">
+                    <div class="tile-header">System Info (Neofetch)</div>
+                    <div class="tile-body neofetch-body font-mono">
+                        <div class="neofetch-row"><span class="font-pink">USER:</span><span>francisco</span></div>
+                        <div class="neofetch-row"><span class="font-pink">OS:</span><span>Artix Linux x86_64</span></div>
+                        <div class="neofetch-row"><span class="font-pink">Kernel:</span><span>7.0.10-zen1-1-zen</span></div>
+                        <div class="neofetch-row"><span class="font-pink">Packages:</span><span>874 (pacman)</span></div>
+                        <div class="neofetch-row"><span class="font-pink">WM:</span><span>Sway (Wayland)</span></div>
+                        <div class="neofetch-row"><span class="font-pink">Shell:</span><span>bash 5.1.16</span></div>
+                    </div>
+                </div>
+
+                <!-- Tile 9: Curriculum Vitae (The SRE / DevOps Resume) -->
+                <div class="linux-tile flex-fill">
+                    <div class="tile-header">[Curriculum Vitae - francisco_cv.md]</div>
+                    <div class="tile-body cv-body scroll-y font-mono">
+                        <h2 class="font-green"># FRANCISCO JUNIOR</h2>
+                        <h4 class="font-pink">## Cloud | DevOps | SRE</h4>
+                        <p class="font-cyan">----------------------------------------</p>
+                        
+                        <h3 class="font-yellow">### Resumo Profissional</h3>
+                        <p>Engenheiro de Software em formação. Focado em automatizar infraestruturas, orquestrar containers e criar soluções resilientes, seguras e altamente escaláveis.</p>
+                        
+                        <h3 class="font-yellow">### Habilidades Técnicas</h3>
+                        <ul>
+                            <li><strong class="font-pink">Sistemas Operacionais:</strong> Linux (Artix/Ubuntu/CentOS), Windows Server</li>
+                            <li><strong class="font-pink">Containers & Orquestração:</strong> Docker, Kubernetes</li>
+                            <li><strong class="font-pink">Infraestrutura como Código (IaC):</strong> Terraform</li>
+                            <li><strong class="font-pink">Scripting & Automação:</strong> PowerShell, Bash</li>
+                            <li><strong class="font-pink">Provedores de Nuvem:</strong> Azure, AWS</li>
+                        </ul>
+                        
+                        <h3 class="font-yellow">### Projetos de Destaque</h3>
+                        <div class="cv-project">
+                            <strong class="font-green">- AD User Creator (Full-Stack)</strong><br>
+                            <span class="btn-subtitle">Gestão automatizada de Active Directory via PowerShell e interface Web JS.</span><br>
+                            <a href="https://github.com/Franciscoafcj/ad-user-creator-main" target="_blank" class="font-cyan">[Link GitHub]</a>
+                        </div>
+                        <div class="cv-project">
+                            <strong class="font-green">- Terraform Azure Dev Environment</strong><br>
+                            <span class="btn-subtitle">IaC para provisionamento automático de VM Linux & Docker na Azure.</span><br>
+                            <a href="https://github.com/Franciscoafcj/terraform-azure-dev-environment" target="_blank" class="font-cyan">[Link GitHub]</a>
+                        </div>
+                        <div class="cv-project">
+                            <strong class="font-green">- Cluster Kubernetes</strong><br>
+                            <span class="btn-subtitle">Manifestos estruturados K8s para orquestração e deploy de microsserviços.</span><br>
+                            <a href="https://github.com/Franciscoafcj/PROJETO-kubernetes-1" target="_blank" class="font-cyan">[Link GitHub]</a>
+                        </div>
+                        <div class="cv-project">
+                            <strong class="font-green">- AD Lockout Monitor</strong><br>
+                            <span class="btn-subtitle">Script PowerShell assíncrono para monitoramento ativo de bloqueios de usuários.</span><br>
+                            <a href="https://github.com/Franciscoafcj/AD-Monitor-Blocked-Users" target="_blank" class="font-cyan">[Link GitHub]</a>
+                        </div>
+
+                        <h3 class="font-yellow">### Acadêmico</h3>
+                        <p>Bacharelado em Engenharia de Software (em andamento)</p>
+                    </div>
+                </div>
+
+                <!-- Tile 10: SONAR Controller & Reboot Button -->
+                <div class="linux-tile">
+                    <div class="tile-header">[D] CONTROLLER: SONAR</div>
+                    <div class="tile-body sonar-body font-mono">
+                        <div class="sonar-controls">
+                            <span class="sonar-btn font-green inset-border">Power: ON</span>
+                            <span class="sonar-btn font-pink inset-border">Discoverable</span>
+                        </div>
+                        <div class="sonar-device font-cyan">
+                            <span>Headphones: Boult Audio Airbass</span>
+                            <span class="font-green">80% [Connected]</span>
+                        </div>
+                        <div class="reboot-panel">
+                            <button class="reboot-btn outset-border" onclick="rebootToWindows()">
+                                <span class="font-pink">&#9889;</span> Reboot to Windows XP
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Scripts section for system interactions -->
+    <script>
+        // System Audio Controller
+        let audioContext = null;
+        let isMuted = false;
+
+        function initAudio() {
+            if (!audioContext) {
+                audioContext = new (window.AudioContext || window.webkitAudioContext)();
+            }
+        }
+
+        function playSystemSound(type) {
+            if (isMuted) return;
+            initAudio();
+            if (audioContext.state === 'suspended') {
+                audioContext.resume();
+            }
+
+            const osc = audioContext.createOscillator();
+            const gain = audioContext.createGain();
+            osc.connect(gain);
+            gain.connect(audioContext.destination);
+
+            const now = audioContext.currentTime;
+
+            if (type === 'beep') {
+                osc.type = 'square';
+                osc.frequency.setValueAtTime(800, now);
+                gain.gain.setValueAtTime(0.08, now);
+                gain.gain.exponentialRampToValueAtTime(0.001, now + 0.15);
+                osc.start(now);
+                osc.stop(now + 0.15);
+            } else if (type === 'error') {
+                osc.type = 'sine';
+                osc.frequency.setValueAtTime(150, now);
+                gain.gain.setValueAtTime(0.15, now);
+                gain.gain.exponentialRampToValueAtTime(0.001, now + 0.3);
+                osc.start(now);
+                osc.stop(now + 0.3);
+            } else if (type === 'click') {
+                osc.type = 'triangle';
+                osc.frequency.setValueAtTime(600, now);
+                gain.gain.setValueAtTime(0.05, now);
+                gain.gain.exponentialRampToValueAtTime(0.001, now + 0.05);
+                osc.start(now);
+                osc.stop(now + 0.05);
+            } else if (type === 'navigation') {
+                osc.type = 'sine';
+                osc.frequency.setValueAtTime(400, now);
+                osc.frequency.exponentialRampToValueAtTime(500, now + 0.08);
+                gain.gain.setValueAtTime(0.05, now);
+                gain.gain.exponentialRampToValueAtTime(0.001, now + 0.1);
+                osc.start(now);
+                osc.stop(now + 0.1);
+            } else if (type === 'startup') {
+                // Synthesize a classic 4-tone retro logon chime
+                const notes = [261.63, 329.63, 392.00, 523.25]; // C4, E4, G4, C5
+                notes.forEach((freq, idx) => {
+                    const o = audioContext.createOscillator();
+                    const g = audioContext.createGain();
+                    o.connect(g);
+                    g.connect(audioContext.destination);
+                    o.type = 'sine';
+                    o.frequency.setValueAtTime(freq, now + idx * 0.12);
+                    g.gain.setValueAtTime(0, now + idx * 0.12);
+                    g.gain.linearRampToValueAtTime(0.08, now + idx * 0.12 + 0.05);
+                    g.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.12 + 0.6);
+                    o.start(now + idx * 0.12);
+                    o.stop(now + idx * 0.12 + 0.6);
+                });
+            }
+        }
+
+        function toggleAudioMute() {
+            isMuted = !isMuted;
+            const audioBtn = document.getElementById('tray-audio-toggle');
+            if (isMuted) {
+                audioBtn.classList.add('sound-muted');
+            } else {
+                audioBtn.classList.remove('sound-muted');
+                playSystemSound('beep');
+            }
+        }
+
+        // Window Draggable Logic (Desktop Only)
+        const mainWindow = document.getElementById('main-window');
+        const titleBar = document.getElementById('window-titlebar');
+        
+        let isDragging = false;
+        let startX, startY;
+        let initialX, initialY;
+
+        titleBar.addEventListener('mousedown', (e) => {
+            if (window.innerWidth <= 768 || mainWindow.classList.contains('maximized')) return;
+            isDragging = true;
+            startX = e.clientX;
+            startY = e.clientY;
+            initialX = mainWindow.offsetLeft;
+            initialY = mainWindow.offsetTop;
+            document.addEventListener('mousemove', dragWindow);
+            document.addEventListener('mouseup', stopDragWindow);
+            playSystemSound('click');
+        });
+
+        function dragWindow(e) {
+            if (!isDragging) return;
+            const dx = e.clientX - startX;
+            const dy = e.clientY - startY;
+            mainWindow.style.left = `${initialX + dx}px`;
+            mainWindow.style.top = `${initialY + dy}px`;
+        }
+
+        function stopDragWindow() {
+            isDragging = false;
+            document.removeEventListener('mousemove', dragWindow);
+            document.removeEventListener('mouseup', stopDragWindow);
+        }
+
+        // Window Control Functions
+        function minimizeWindow() {
+            mainWindow.classList.add('minimized');
+            const tab = document.getElementById('taskbar-tab-window');
+            tab.classList.remove('active');
+            tab.classList.add('minimized');
+            playSystemSound('navigation');
+        }
+
+        function toggleMaximize() {
+            if (window.innerWidth <= 768) return; // Disable maximize toggle logic on mobile
+            mainWindow.classList.toggle('maximized');
+            const isMax = mainWindow.classList.contains('maximized');
+            if (isMax) {
+                mainWindow.style.top = '0';
+                mainWindow.style.left = '0';
+            } else {
+                mainWindow.style.top = '8%';
+                mainWindow.style.left = '20%';
+            }
+            playSystemSound('navigation');
+        }
+
+        function closeWindow() {
+            mainWindow.style.display = 'none';
+            document.getElementById('taskbar-tab-window').style.display = 'none';
+            playSystemSound('error');
+        }
+
+        function openWindow() {
+            mainWindow.style.display = 'flex';
+            mainWindow.classList.remove('minimized');
+            const tab = document.getElementById('taskbar-tab-window');
+            tab.style.display = 'flex';
+            tab.classList.add('active');
+            tab.classList.remove('minimized');
+            playSystemSound('startup');
+        }
+
+        function toggleMinimizeFromTaskbar() {
+            const isMin = mainWindow.classList.contains('minimized');
+            const isClosed = mainWindow.style.display === 'none';
+            
+            if (isClosed) {
+                openWindow();
+                return;
+            }
+
+            if (isMin) {
+                mainWindow.classList.remove('minimized');
+                document.getElementById('taskbar-tab-window').classList.add('active');
+                document.getElementById('taskbar-tab-window').classList.remove('minimized');
+                playSystemSound('navigation');
+            } else {
+                minimizeWindow();
+            }
+        }
+
+        // Desktop Shortcut Select Icon
+        function selectIcon(element) {
+            document.querySelectorAll('.desktop-icon').forEach(el => el.classList.remove('selected'));
+            element.classList.add('selected');
+            playSystemSound('beep');
+        }
+
+        // Dismiss selections when clicking desktop background
+        document.querySelector('.desktop').addEventListener('click', (e) => {
+            if (e.target.classList.contains('desktop')) {
+                document.querySelectorAll('.desktop-icon').forEach(el => el.classList.remove('selected'));
+                document.getElementById('start-menu').classList.remove('open');
+            }
+        });
+
+        // Start Menu Toggling
+        function toggleStartMenu() {
+            const startMenu = document.getElementById('start-menu');
+            startMenu.classList.toggle('open');
+            playSystemSound('click');
+        }
+
+        // System Help Modal Toggle
+        function toggleHelpModal() {
+            const modal = document.getElementById('help-modal');
+            if (modal.style.display === 'none') {
+                modal.style.display = 'block';
+                playSystemSound('navigation');
+            } else {
+                modal.style.display = 'none';
+                playSystemSound('click');
+            }
+        }
+
+        // Shutdown simulation
+        function shutdownSystem() {
+            playSystemSound('error');
+            setTimeout(() => {
+                alert("Desligando... Brincadeira! O Francisco está pronto para automatizar sua infraestrutura.");
+            }, 300);
+        }
+
+        // System Tray Clock script
+        function updateClock() {
+            const clockEl = document.getElementById('tray-clock');
+            const now = new Date();
+            let hours = now.getHours();
+            let minutes = now.getMinutes();
+            const ampm = hours >= 12 ? ' PM' : ' AM';
+            hours = hours % 12;
+            hours = hours ? hours : 12; // the hour '0' should be '12'
+            minutes = minutes < 10 ? '0' + minutes : minutes;
+            clockEl.textContent = hours + ':' + minutes + ampm;
+        }
+        setInterval(updateClock, 1000);
+        updateClock();
+
+        // Notepad Focus Function
+        function focusNotepad() {
+            const textarea = document.querySelector('.notepad-textarea');
+            if (textarea) {
+                textarea.focus();
+                playSystemSound('click');
+            }
+        }
+
+        // ========================================================================
+        // Dual Boot Transition & Linux Desktop Script Logic
+        // ========================================================================
+
+        // Linux Clock & Date update
+        function updateLinuxClock() {
+            const clockEl = document.getElementById('linux-clock');
+            const dateEl = document.getElementById('linux-date');
+            if (!clockEl || !dateEl) return;
+            const now = new Date();
+            
+            let hours = now.getHours();
+            let minutes = now.getMinutes();
+            let seconds = now.getSeconds();
+            const ampm = hours >= 12 ? 'PM' : 'AM';
+            hours = hours % 12;
+            hours = hours ? hours : 12;
+            minutes = minutes < 10 ? '0' + minutes : minutes;
+            seconds = seconds < 10 ? '0' + seconds : seconds;
+            clockEl.textContent = `${hours}:${minutes}:${seconds} ${ampm}`;
+            
+            const days = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+            const day = days[now.getDay()];
+            const dd = now.getDate() < 10 ? '0' + now.getDate() : now.getDate();
+            const mm = (now.getMonth() + 1) < 10 ? '0' + (now.getMonth() + 1) : (now.getMonth() + 1);
+            const yy = now.getFullYear().toString().substr(-2);
+            dateEl.textContent = `${day} ${dd}/${mm}/${yy}`;
+        }
+        setInterval(updateLinuxClock, 1000);
+
+        let activeGrubSelection = 'linux'; // 'linux' or 'win'
+        let grubTimerInterval = null;
+
+        function playBiosBeep() {
+            if (isMuted) return;
+            initAudio();
+            const osc = audioContext.createOscillator();
+            const gain = audioContext.createGain();
+            osc.connect(gain);
+            gain.connect(audioContext.destination);
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(880, audioContext.currentTime);
+            gain.gain.setValueAtTime(0.08, audioContext.currentTime);
+            gain.gain.exponentialRampToValueAtTime(0.001, audioContext.currentTime + 0.1);
+            osc.start();
+            osc.stop(audioContext.currentTime + 0.1);
+        }
+
+        function playLinuxStartup() {
+            if (isMuted) return;
+            initAudio();
+            const now = audioContext.currentTime;
+            // Modern chord synth chime
+            const notes = [130.81, 196.00, 261.63, 329.63, 392.00, 523.25]; // C3, G3, C4, E4, G4, C5
+            notes.forEach((freq, idx) => {
+                const o = audioContext.createOscillator();
+                const g = audioContext.createGain();
+                const filter = audioContext.createBiquadFilter();
+                
+                o.connect(filter);
+                filter.connect(g);
+                g.connect(audioContext.destination);
+                
+                o.type = 'sawtooth';
+                o.frequency.setValueAtTime(freq, now + idx * 0.04);
+                
+                filter.type = 'lowpass';
+                filter.frequency.setValueAtTime(200, now);
+                filter.frequency.exponentialRampToValueAtTime(1500, now + 1.0);
+                
+                g.gain.setValueAtTime(0, now);
+                g.gain.linearRampToValueAtTime(0.04, now + idx * 0.04 + 0.1);
+                g.gain.exponentialRampToValueAtTime(0.001, now + 1.2);
+                
+                o.start(now);
+                o.stop(now + 1.2);
+            });
+        }
+
+        // GRUB menu Keyboard Navigator
+        function handleGrubKeys(e) {
+            const linuxOpt = document.getElementById('grub-opt-linux');
+            const winOpt = document.getElementById('grub-opt-win');
+            
+            if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+                playSystemSound('click');
+                clearInterval(grubTimerInterval); // stop countdown on interaction
+                document.getElementById('grub-countdown').parentNode.style.display = 'none';
+                
+                if (activeGrubSelection === 'linux') {
+                    activeGrubSelection = 'win';
+                    linuxOpt.classList.remove('selected');
+                    linuxOpt.innerHTML = '&nbsp;&nbsp;Artix Linux (Sway WM)';
+                    winOpt.classList.add('selected');
+                    winOpt.innerHTML = '* Windows XP Professional (Luna Blue)';
+                } else {
+                    activeGrubSelection = 'linux';
+                    winOpt.classList.remove('selected');
+                    winOpt.innerHTML = '&nbsp;&nbsp;Windows XP Professional (Luna Blue)';
+                    linuxOpt.classList.add('selected');
+                    linuxOpt.innerHTML = '* Artix Linux (Sway WM)';
+                }
+            } else if (e.key === 'Enter') {
+                playBiosBeep();
+                clearInterval(grubTimerInterval);
+                document.removeEventListener('keydown', handleGrubKeys);
+                executeGrubChoice();
+            }
+        }
+
+        // Initiate Dual Boot Sequence
+        function startDualBoot(os) {
+            playSystemSound('navigation');
+            // Hide windows
+            document.getElementById('xp-system-wrapper').style.display = 'none';
+            document.getElementById('help-modal').style.display = 'none';
+            
+            // Show boot screen
+            document.getElementById('boot-screen-wrapper').style.display = 'flex';
+            document.getElementById('grub-screen').style.display = 'flex';
+            document.getElementById('boot-console').style.display = 'none';
+            document.getElementById('xp-loading-screen').style.display = 'none';
+            
+            // Focus options
+            activeGrubSelection = 'linux';
+            const linuxOpt = document.getElementById('grub-opt-linux');
+            const winOpt = document.getElementById('grub-opt-win');
+            linuxOpt.classList.add('selected');
+            linuxOpt.innerHTML = '* Artix Linux (Sway WM)';
+            winOpt.classList.remove('selected');
+            winOpt.innerHTML = '&nbsp;&nbsp;Windows XP Professional (Luna Blue)';
+            
+            // Bind keyboard listeners
+            document.addEventListener('keydown', handleGrubKeys);
+            
+            // Reset and start countdown
+            let seconds = 3;
+            document.getElementById('grub-countdown').textContent = seconds;
+            document.getElementById('grub-countdown').parentNode.style.display = 'block';
+            
+            grubTimerInterval = setInterval(() => {
+                seconds--;
+                document.getElementById('grub-countdown').textContent = seconds;
+                if (seconds <= 0) {
+                    clearInterval(grubTimerInterval);
+                    document.removeEventListener('keydown', handleGrubKeys);
+                    executeGrubChoice();
+                }
+            }, 1000);
+        }
+
+        function executeGrubChoice() {
+            document.getElementById('grub-screen').style.display = 'none';
+            
+            if (activeGrubSelection === 'linux') {
+                bootLinuxOS();
+            } else {
+                bootWindowsXP();
+            }
+        }
+
+        // systemd startup logs lines (from user screenshot)
+        const systemdStartupLogs = [
+            "Starting version 249.2-1-artix",
+            ":: mounting /dev/disk/by-uuid/0868ca58-6212-404b-91d8-b512c612c58a on real root",
+            "[  OK  ] Started Apply Kernel Variables.",
+            "[  OK  ] Mounted Kernel Debug File System.",
+            "[  OK  ] Mounted Huge Pages File System.",
+            "[  OK  ] Mounted POSIX Message Queue File System.",
+            "[  OK  ] Started Read and set NIS domainname from /etc/sysconfig/network.",
+            "[  OK  ] Activated swap /dev/mapper/cl-swap.",
+            "[  OK  ] Reached target Swap.",
+            "[  OK  ] Started Remount Root and Kernel File Systems.",
+            "Starting Flush Journal to Persistent Storage...",
+            "Starting Load/Save Random Seed...",
+            "Starting Create Static Device Nodes in /dev...",
+            "[  OK  ] Started Load/Save Random Seed.",
+            "[  OK  ] Started Flush Journal to Persistent Storage.",
+            "[  OK  ] Started Setup Virtual Console.",
+            "[  OK  ] Started Create Static Device Nodes in /dev.",
+            "Starting udev Kernel Device Manager...",
+            "[  OK  ] Started udev Kernel Device Manager.",
+            "[  OK  ] Created slice system-lvm2\\x2dpvscan.slice.",
+            "Starting LVM event activation on device 8:2...",
+            "[  OK  ] Started Monitoring of LVM2 mirrors, snapshots etc. using dmeventd or progress polling.",
+            "[  OK  ] Reached target Local File Systems (Pre).",
+            "Starting File System Check on /dev/disk/by-uuid/0868ca58-6212-404b-91d8-b512c612c58a...",
+            "[  OK  ] Started LVM event activation on device 8:2.",
+            "[  OK  ] Started File System Check on /dev/disk/by-uuid/0868ca58-6212-404b-91d8-b512c612c58a.",
+            "Mounting /boot...",
+            "[  OK  ] Mounted /boot.",
+            "[  OK  ] Reached target Local File Systems.",
+            "Starting Import network configuration from initramfs...",
+            "Starting Tell Plymouth To Write Out Runtime Data...",
+            "Starting Restore /run/initramfs on shutdown...",
+            "[  OK  ] Started Restore /run/initramfs on shutdown.",
+            "[  OK  ] Started Tell Plymouth To Write Out Runtime Data.",
+            "[  OK  ] Started Import network configuration from initramfs.",
+            "Starting Create Volatile Files and Directories...",
+            "[  OK  ] Started Create Volatile Files and Directories.",
+            "Starting Security Auditing Service...",
+            "[  OK  ] Started Security Auditing Service.",
+            "[  OK  ] Reached target Multi-User System.",
+            "[  OK  ] Reached target Graphical Interface.",
+            "Starting Sway Tiling Window Manager..."
+        ];
+
+        // Animate console output log lines
+        function bootLinuxOS() {
+            const consoleWrapper = document.getElementById('boot-console');
+            const linesContainer = document.getElementById('console-lines-container');
+            consoleWrapper.style.display = 'flex';
+            linesContainer.innerHTML = '';
+            
+            let lineIndex = 0;
+            
+            function printNextLine() {
+                if (lineIndex < systemdStartupLogs.length) {
+                    const text = systemdStartupLogs[lineIndex];
+                    const div = document.createElement('div');
+                    div.className = 'console-line';
+                    
+                    if (text.startsWith('[  OK  ]')) {
+                        div.innerHTML = `<span class="status-ok">[  OK  ]</span>${text.substring(8)}`;
+                    } else if (text.startsWith('Starting ')) {
+                        div.innerHTML = `<span class="status-start">Starting </span>${text.substring(9)}`;
+                    } else {
+                        div.textContent = text;
+                    }
+                    
+                    linesContainer.appendChild(div);
+                    consoleWrapper.scrollTop = consoleWrapper.scrollHeight;
+                    lineIndex++;
+                    
+                    // Random console printing delay
+                    const delay = Math.random() * 80 + 30;
+                    setTimeout(printNextLine, delay);
+                } else {
+                    // Boot finished
+                    setTimeout(() => {
+                        playLinuxStartup();
+                        document.getElementById('boot-screen-wrapper').style.display = 'none';
+                        document.getElementById('linux-desktop-wrapper').style.display = 'flex';
+                        focusLinuxTerminal();
+                    }, 500);
+                }
+            }
+            
+            printNextLine();
+        }
+
+        // Reboot back to Windows XP
+        function rebootToWindows() {
+            stopMusicSynth();
+            playBiosBeep();
+            
+            // Show shutdown console log
+            document.getElementById('linux-desktop-wrapper').style.display = 'none';
+            document.getElementById('boot-screen-wrapper').style.display = 'flex';
+            document.getElementById('grub-screen').style.display = 'none';
+            
+            const consoleWrapper = document.getElementById('boot-console');
+            const linesContainer = document.getElementById('console-lines-container');
+            consoleWrapper.style.display = 'flex';
+            linesContainer.innerHTML = '';
+            
+            const shutdownLogs = [
+                "[  OK  ] Stopped Sway Tiling Window Manager.",
+                "[  OK  ] Stopped Graphical Interface.",
+                "[  OK  ] Stopped Multi-User System.",
+                "[  OK  ] Deactivated swap /dev/mapper/cl-swap.",
+                "[  OK  ] Unmounted /boot.",
+                "[  OK  ] Reached target Unmount All Filesystems.",
+                "[  OK  ] Reached target Shutdown.",
+                "reboot: Restarting system"
+            ];
+            
+            let idx = 0;
+            function printShutdownLine() {
+                if (idx < shutdownLogs.length) {
+                    const div = document.createElement('div');
+                    div.className = 'console-line';
+                    const text = shutdownLogs[idx];
+                    
+                    if (text.startsWith('[  OK  ]')) {
+                        div.innerHTML = `<span class="status-ok">[  OK  ]</span>${text.substring(8)}`;
+                    } else {
+                        div.textContent = text;
+                    }
+                    
+                    linesContainer.appendChild(div);
+                    consoleWrapper.scrollTop = consoleWrapper.scrollHeight;
+                    idx++;
+                    setTimeout(printShutdownLine, 120);
+                } else {
+                    // Trigger Windows loading screen
+                    setTimeout(() => {
+                        bootWindowsXP();
+                    }, 600);
+                }
+            }
+            printShutdownLine();
+        }
+
+        function bootWindowsXP() {
+            document.getElementById('boot-console').style.display = 'none';
+            document.getElementById('xp-loading-screen').style.display = 'flex';
+            
+            // Wait, then load windows XP desktop
+            setTimeout(() => {
+                playSystemSound('startup');
+                document.getElementById('boot-screen-wrapper').style.display = 'none';
+                document.getElementById('xp-loading-screen').style.display = 'none';
+                
+                // Show XP Desktop
+                document.getElementById('xp-system-wrapper').style.display = 'block';
+                openWindow();
+            }, 3000);
+        }
+
+        // Focus Linux terminal input
+        function focusLinuxTerminal() {
+            const input = document.getElementById('linux-terminal-input');
+            if (input) {
+                input.focus();
+            }
+        }
+
+        // Interactive Linux Terminal logic
+        function handleLinuxTerminalKey(e) {
+            if (e.key === 'Enter') {
+                const input = document.getElementById('linux-terminal-input');
+                const history = document.getElementById('linux-terminal-history');
+                const cmd = input.value.trim();
+                
+                if (cmd === '') return;
+                
+                // Print command prompt
+                const cmdLine = document.createElement('div');
+                cmdLine.innerHTML = `<span class="terminal-prompt">francisco ~ ($)</span> <span style="color: #fff;">${cmd}</span>`;
+                history.appendChild(cmdLine);
+                
+                // Parse command
+                const parts = cmd.split(' ');
+                const baseCmd = parts[0].toLowerCase();
+                const args = parts.slice(1).join(' ');
+                
+                const response = document.createElement('div');
+                response.className = 'terminal-log';
+                
+                if (baseCmd === 'clear') {
+                    history.innerHTML = '';
+                    input.value = '';
+                    return;
+                } else if (baseCmd === 'help') {
+                    response.innerHTML = `Comandos dispon&iacute;veis:<br>
+                    <span class="font-pink">neofetch</span> - exibe informa&ccedil;&otilde;es do sistema<br>
+                    <span class="font-pink">cv</span> - mostra o curr&iacute;culo detalhado<br>
+                    <span class="font-pink">ls</span> ou <span class="font-pink">projects</span> - lista reposit&oacute;rios de projetos<br>
+                    <span class="font-pink">cowsay [mensagem]</span> - o mascote cow diz algo<br>
+                    <span class="font-pink">clear</span> - limpa a tela<br>
+                    <span class="font-pink">reboot</span> ou <span class="font-pink">exit</span> - reinicia de volta ao Windows XP`;
+                } else if (baseCmd === 'neofetch') {
+                    response.innerHTML = `<pre class="font-cyan" style="line-height:1.2; font-size:11px;">
+      /\\       francisco@artix
+     /  \\      ---------------
+    /\\  /\\     OS: Artix Linux x86_64
+   /  \\/  \\    Kernel: 7.0.10-zen1-1-zen
+  /   ||   \\   WM: Sway (Wayland)
+ /____||____\\  Shell: bash 5.1.16
+               Terminal: Sway Terminal
+</pre>`;
+                } else if (baseCmd === 'cv' || (baseCmd === 'cat' && args.toLowerCase() === 'cv.md')) {
+                    response.innerHTML = `<div style="padding-left:10px; border-left:1px dashed #5c8cf4; margin: 4px 0;">
+                        <span class="font-green"># FRANCISCO JUNIOR</span><br>
+                        <span class="font-pink">## Cloud | DevOps | SRE</span><br>
+                        Focado em automatizar infraestruturas, orquestrar containers e criar soluções resilientes.<br>
+                        <span class="font-yellow">Habilidades:</span> Linux, Docker, K8s, Terraform, PowerShell, Bash, Azure, AWS.<br>
+                        <span class="font-yellow">Acad&ecirc;mico:</span> Engenharia de Software (em andamento)
+                    </div>`;
+                } else if (baseCmd === 'ls' || baseCmd === 'projects') {
+                    response.innerHTML = `ad-user-creator-main/ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; PROJETO-kubernetes-1/<br>
+                    terraform-azure-dev-environment/ &nbsp; AD-Monitor-Blocked-Users/<br>
+                    cv.md`;
+                } else if (baseCmd === 'cowsay') {
+                    const msg = args ? args : 'Moo! Francisco DevOps!';
+                    response.innerHTML = `<pre style="line-height:1.2; font-size:11px; color:#abb2bf;">
+ _____________________
+< ${msg} >
+ ---------------------
+        \\   ^__^
+         \\  (oo)\\_______
+            (__)\\       )\\/\\
+                ||----w |
+                ||     ||
+</pre>`;
+                } else if (baseCmd === 'reboot' || baseCmd === 'exit') {
+                    rebootToWindows();
+                    input.value = '';
+                    return;
+                } else {
+                    response.textContent = `bash: ${baseCmd}: comando n&atilde;o encontrado. Digite 'help' para ajuda.`;
+                }
+                
+                history.appendChild(response);
+                history.scrollTop = history.scrollHeight;
+                input.value = '';
+                playSystemSound('click');
+            }
+        }
+
+        // Vosza procedural chiptune synth player
+        let musicInterval = null;
+        let musicPlaying = false;
+
+        function playMusicSynth() {
+            if (musicPlaying) return;
+            musicPlaying = true;
+            initAudio();
+            
+            const vinyl = document.getElementById('vinyl-rec');
+            if (vinyl) vinyl.classList.add('playing');
+            
+            const chords = [
+                [261.63, 329.63, 392.00], // C major
+                [293.66, 349.23, 440.00], // D minor
+                [349.23, 440.00, 523.25], // F major
+                [392.00, 493.88, 587.33]  // G major
+            ];
+            
+            let step = 0;
+            const progress = document.getElementById('media-progress-inner');
+            
+            musicInterval = setInterval(() => {
+                if (isMuted) return;
+                const now = audioContext.currentTime;
+                const chordIdx = Math.floor(step / 4) % chords.length;
+                const freq = chords[chordIdx][step % 3];
+                
+                const osc = audioContext.createOscillator();
+                const gain = audioContext.createGain();
+                
+                osc.connect(gain);
+                gain.connect(audioContext.destination);
+                
+                // retro style triangle/square wave
+                osc.type = (step % 2 === 0) ? 'triangle' : 'sine';
+                osc.frequency.setValueAtTime(freq, now);
+                
+                gain.gain.setValueAtTime(0.04, now);
+                gain.gain.exponentialRampToValueAtTime(0.001, now + 0.35);
+                
+                osc.start(now);
+                osc.stop(now + 0.4);
+                
+                step++;
+                if (progress) {
+                    progress.style.width = `${(step * 4) % 100}%`;
+                }
+            }, 300);
+        }
+
+        function stopMusicSynth() {
+            musicPlaying = false;
+            if (musicInterval) {
+                clearInterval(musicInterval);
+                musicInterval = null;
+            }
+            const vinyl = document.getElementById('vinyl-rec');
+            if (vinyl) vinyl.classList.remove('playing');
+            const progress = document.getElementById('media-progress-inner');
+            if (progress) progress.style.width = '0%';
+        }
+
+        // Bind startup events
+        window.addEventListener('load', () => {
+            updateClock();
+            updateLinuxClock();
+        });
+    </script>
+</body>
+</html>
