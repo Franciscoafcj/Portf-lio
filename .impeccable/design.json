@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-06-21T14:26:00Z",
+  "title": "Design System: Dual Boot Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "xp-blue-dark": { "role": "primary", "displayName": "Luna Blue Dark", "canonical": "#0058e6" },
+      "xp-blue-medium": { "role": "primary", "displayName": "Luna Blue Medium", "canonical": "#0054e3" },
+      "xp-blue-light": { "role": "primary", "displayName": "Luna Blue Light", "canonical": "#3a93ff" },
+      "xp-dialog-bg": { "role": "neutral", "displayName": "XP Dialog Background", "canonical": "#ece9d8" },
+      "tokyo-night-bg": { "role": "primary", "displayName": "Tokyo Night Background", "canonical": "#0f0d19" },
+      "tokyo-night-accent-blue": { "role": "primary", "displayName": "Tokyo Night Blue", "canonical": "#5c8cf4" },
+      "tokyo-night-accent-pink": { "role": "primary", "displayName": "Tokyo Night Pink", "canonical": "#c9758a" }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display Font", "purpose": "Profile name heading." },
+      "body": { "displayName": "Body Font", "purpose": "Standard UI dialog texts." },
+      "terminal": { "displayName": "Terminal Font", "purpose": "Linux workspaces, log files, shell prompt." }
+    },
+    "shadows": [
+      { "name": "xp-dialog-shadow", "value": "2px 4px 10px rgba(0,0,0,0.3)", "purpose": "Gives draggable windows desktop depth." },
+      { "name": "linux-tile-glow", "value": "0 4px 10px rgba(0,0,0,0.4)", "purpose": "Gives tiled workspaces a neon glow." }
+    ],
+    "motion": [
+      { "name": "ease-out", "value": "cubic-bezier(0.23, 1, 0.32, 1)", "purpose": "Snappy click response, custom ease-out." },
+      { "name": "ease-in-out", "value": "cubic-bezier(0.77, 0, 0.175, 1)", "purpose": "Smooth on-screen movement." }
+    ],
+    "breakpoints": [
+      { "name": "mobile", "value": "768px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Start Button",
+      "kind": "button",
+      "refersTo": "button-start",
+      "description": "The classic Windows XP Start button.",
+      "html": "<button class=\"ds-start-btn\"><svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M2,4 Q7,2 11,5 L11,14 Q7,11 2,13 Z\" fill=\"#ca3713\"/><path d=\"M13,5 Q17,2 22,4 L22,13 Q17,11 13,14 Z\" fill=\"#5eaf5e\"/><path d=\"M2,14 Q7,12 11,15 L11,23 Q7,20 2,22 Z\" fill=\"#0f3db4\"/><path d=\"M13,15 Q17,12 22,14 L22,22 Q17,20 13,23 Z\" fill=\"#ffe070\"/></svg>start</button>",
+      "css": ".ds-start-btn { display: flex; align-items: center; gap: 5px; background: linear-gradient(#5eaf5e, #3c813c); border: 1px solid #2d602d; color: #fff; padding: 2px 15px 2px 8px; border-radius: 5px; font-weight: bold; cursor: pointer; text-shadow: 1px 1px 1px #000; box-shadow: inset 1px 1px 0px #8fff8f, 0px 1px 2px rgba(0,0,0,0.4); } .ds-start-btn:active { transform: scale(0.97); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Retro Dual Boot System",
+    "overview": "This system represents a high-fidelity visual emulation of two contrasting operating systems: the bright, consumer-friendly Windows XP Luna Blue desktop environment (circa 2001) and a sleek, developer-focused Artix Linux Sway Tiling Window Manager environment using the Tokyo Night color scheme.",
+    "keyCharacteristics": [
+      "OS Duality: Contrast between Windows desktop and Linux workspaces",
+      "Micro-Interactions: Instant active responses, custom cursors, spatial modal entrances",
+      "Audio Feedback: Context-aware synthesized system sounds"
+    ],
+    "rules": [
+      { "name": "The Contrast Rule", "body": "Under no circumstances should body text fall below a 4.5:1 contrast ratio. Subtitles in the XP dialog must be dark gray (#555 or darker) to maintain readability.", "section": "colors" },
+      { "name": "The Tactile Bevel Rule", "body": "Elements in XP are either outset (buttons, tabs at rest) or inset (text inputs, panels). Depth is defined by light source directions (top-left light, bottom-right dark).", "section": "elevation" }
+    ],
+    "dos": [
+      "Do use text-wrap: balance on headers and titles to prevent bad orphans.",
+      "Do support prefers-reduced-motion media queries to immediately halt console transitions, record spins, and tile delays.",
+      "Do trigger audio beeps and startup chords on click/boot events."
+    ],
+    "donts": [
+      "Don't use side-stripe borders (e.g. border-left: 2px solid #5c8cf4) on CV projects or cards. Use a subtle background tint instead.",
+      "Don't use modern gradient text (background-clip: text) or glassmorphism blurs on classic retro XP elements.",
+      "Don't allow header words to overflow the screen width. Use clamp sizes and test mobile breakpoints."
+    ]
+  }
+}

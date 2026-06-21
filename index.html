@@ -15,7 +15,7 @@
 </head>
 <body>
 
-    <div id="xp-system-wrapper">
+    <div id="xp-system-wrapper" role="main">
         <!-- Desktop Environment -->
         <div class="desktop">
         
@@ -249,7 +249,7 @@ Engenheiro de Software em formação. Focado em automatizar infraestruturas, orq
         </div>
 
         <!-- Start Menu Popup -->
-        <div class="start-menu" id="start-menu">
+        <div class="start-menu" id="start-menu" role="navigation" aria-label="Menu Iniciar">
             <div class="start-menu-header">
                 <div class="start-menu-avatar">
                     <img src="profile.png" alt="Francisco Junior">
@@ -351,7 +351,7 @@ Engenheiro de Software em formação. Focado em automatizar infraestruturas, orq
     </div>
 
     <!-- Help Dialog Modal -->
-    <div id="help-modal" class="window" style="display:none; position: fixed; top: 25%; left: 30%; width: 350px; z-index: 200;">
+    <div id="help-modal" class="window help-modal">
         <div class="window-titlebar">
             <div class="window-title">
                 <img src="icons/HelpandSupport.png" alt="" style="width:16px; height:16px;">
@@ -470,7 +470,7 @@ Engenheiro de Software em formação. Focado em automatizar infraestruturas, orq
             <div class="linux-col col-1">
                 
                 <!-- Tile 1: Terminal Console -->
-                <div class="linux-tile flex-fill">
+                <div class="linux-tile flex-fill" style="--i: 0">
                     <div class="tile-header">Terminal Console - francisco@artix:~</div>
                     <div class="tile-body terminal-body" onclick="focusLinuxTerminal()">
                         <div class="terminal-history" id="linux-terminal-history">
@@ -491,7 +491,7 @@ Engenheiro de Software em formação. Focado em automatizar infraestruturas, orq
                 </div>
 
                 <!-- Tile 2: Prefrontal Cortex (Brain ASCII) -->
-                <div class="linux-tile">
+                <div class="linux-tile" style="--i: 1">
                     <div class="tile-header">[Prefrontal cortex]</div>
                     <div class="tile-body ascii-body font-pink text-center">
 <pre class="ascii-brain">
@@ -512,7 +512,7 @@ Engenheiro de Software em formação. Focado em automatizar infraestruturas, orq
                 </div>
 
                 <!-- Tile 3: Somatosensory Cortex (Hardware Temps) -->
-                <div class="linux-tile">
+                <div class="linux-tile" style="--i: 2">
                     <div class="tile-header">[Somatosensory Cortex]</div>
                     <div class="tile-body scroll-y font-pink font-mono" style="max-height: 120px;">
                         <div class="sensor-row"><span>ACPITZ_TEMP1</span><span class="font-yellow">66°C</span></div>
@@ -529,7 +529,7 @@ Engenheiro de Software em formação. Focado em automatizar infraestruturas, orq
                 </div>
 
                 <!-- Tile 4: Vosza Media Player -->
-                <div class="linux-tile">
+                <div class="linux-tile" style="--i: 3">
                     <div class="tile-header">Vosza Music Player</div>
                     <div class="tile-body media-body">
                         <div class="media-art inset-border">
@@ -556,7 +556,7 @@ Engenheiro de Software em formação. Focado em automatizar infraestruturas, orq
             <div class="linux-col col-2">
                 
                 <!-- Tile 5: Visual Cortex (ASCII Face) -->
-                <div class="linux-tile flex-fill">
+                <div class="linux-tile flex-fill" style="--i: 4">
                     <div class="tile-header">[Visual cortex]</div>
                     <div class="tile-body ascii-body font-cyan text-center">
 <pre class="ascii-face">
@@ -573,7 +573,7 @@ Engenheiro de Software em formação. Focado em automatizar infraestruturas, orq
                 </div>
 
                 <!-- Tile 6: Hippocampus (Resource usage bars) -->
-                <div class="linux-tile">
+                <div class="linux-tile" style="--i: 5">
                     <div class="tile-header">[Hippocampus] - Resources</div>
                     <div class="tile-body font-mono">
                         <div class="res-bar-container">
@@ -598,7 +598,7 @@ Engenheiro de Software em formação. Focado em automatizar infraestruturas, orq
                 </div>
 
                 <!-- Tile 7: Device Network wlan0 -->
-                <div class="linux-tile">
+                <div class="linux-tile" style="--i: 6">
                     <div class="tile-header">DEVICE: wlan0</div>
                     <div class="tile-body font-mono font-cyan">
                         <div class="sensor-row"><span class="font-green">[UP] [UP]</span><span>WiFi Connected</span></div>
@@ -615,7 +615,7 @@ Engenheiro de Software em formação. Focado em automatizar infraestruturas, orq
             <div class="linux-col col-3">
                 
                 <!-- Tile 8: System Info (Neofetch) -->
-                <div class="linux-tile">
+                <div class="linux-tile" style="--i: 7">
                     <div class="tile-header">System Info (Neofetch)</div>
                     <div class="tile-body neofetch-body font-mono">
                         <div class="neofetch-row"><span class="font-pink">USER:</span><span>francisco</span></div>
@@ -628,7 +628,7 @@ Engenheiro de Software em formação. Focado em automatizar infraestruturas, orq
                 </div>
 
                 <!-- Tile 9: Curriculum Vitae (The SRE / DevOps Resume) -->
-                <div class="linux-tile flex-fill">
+                <div class="linux-tile flex-fill" style="--i: 8">
                     <div class="tile-header">[Curriculum Vitae - francisco_cv.md]</div>
                     <div class="tile-body cv-body scroll-y font-mono">
                         <h2 class="font-green"># FRANCISCO JUNIOR</h2>
@@ -675,7 +675,7 @@ Engenheiro de Software em formação. Focado em automatizar infraestruturas, orq
                 </div>
 
                 <!-- Tile 10: SONAR Controller & Reboot Button -->
-                <div class="linux-tile">
+                <div class="linux-tile" style="--i: 9">
                     <div class="tile-header">[D] CONTROLLER: SONAR</div>
                     <div class="tile-body sonar-body font-mono">
                         <div class="sonar-controls">
@@ -902,11 +902,12 @@ Engenheiro de Software em formação. Focado em automatizar infraestruturas, orq
         // System Help Modal Toggle
         function toggleHelpModal() {
             const modal = document.getElementById('help-modal');
-            if (modal.style.display === 'none') {
-                modal.style.display = 'block';
+            const isOpen = modal.classList.contains('open');
+            if (!isOpen) {
+                modal.classList.add('open');
                 playSystemSound('navigation');
             } else {
-                modal.style.display = 'none';
+                modal.classList.remove('open');
                 playSystemSound('click');
             }
         }
