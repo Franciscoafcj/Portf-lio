@@ -299,6 +299,25 @@ body {
     text-decoration: underline;
 }
 
+/* Troca de idioma: link na janela e indicador na bandeja, como a barra de idiomas do XP */
+.lang-link {
+    margin-left: auto;
+    padding: 2px 6px;
+    color: #0b3fae;
+    font-weight: bold;
+}
+
+.tray-lang {
+    background: #316ac5;
+    border: 1px solid #8fb3f5;
+    color: #fff;
+    font-size: 10px;
+    font-weight: bold;
+    line-height: 1;
+    padding: 2px 3px;
+    text-decoration: none;
+}
+
 /* Window Content Body */
 .window-body {
     padding: 12px;

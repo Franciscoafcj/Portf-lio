@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Francisco Junior | Cloud, DevOps and SRE</title>
+    
+    <!-- Meta Tags SEO -->
+    <meta name="description" content="Interactive portfolio of Francisco Junior: IT infrastructure, Cloud, DevOps and observability, in Windows XP style.">
+    <meta name="keywords" content="DevOps, SRE, Cloud, Windows XP, Retro, Portfolio, Kubernetes, Docker, Terraform">
+    <meta name="author" content="Francisco Junior">
+    
+    <!-- Prévia ao compartilhar (LinkedIn, WhatsApp etc.) -->
+    <link rel="canonical" href="https://franciscoafcj.github.io/Portf-lio/en/">
+    <link rel="alternate" hreflang="pt-BR" href="https://franciscoafcj.github.io/Portf-lio/">
+    <link rel="alternate" hreflang="en" href="https://franciscoafcj.github.io/Portf-lio/en/">
+    <link rel="alternate" hreflang="x-default" href="https://franciscoafcj.github.io/Portf-lio/">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:url" content="https://franciscoafcj.github.io/Portf-lio/en/">
+    <meta property="og:title" content="Francisco Junior | Cloud, DevOps and SRE">
+    <meta property="og:description" content="Experience, projects and résumé in IT infrastructure, Cloud and DevOps, in a Windows XP style portfolio.">
+    <meta property="og:image" content="https://franciscoafcj.github.io/Portf-lio/og-image.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Windows XP style window with a picture of Francisco Junior and the words Cloud, DevOps and SRE">
+    <meta name="twitter:card" content="summary_large_image">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <div id="xp-system-wrapper" role="main">
+        <!-- Desktop Environment -->
+        <div class="desktop">
+        
+        <!-- Desktop Shortcuts -->
+        <div class="desktop-icons">
+            <div class="desktop-icon" id="icon-my-computer" onclick="selectIcon(this)" ondblclick="openWindow()">
+                <img src="../icons/MyComputer.png" alt="My Computer">
+                <div class="desktop-icon-label">My Computer</div>
+            </div>
+            
+            <div class="desktop-icon" id="icon-portfolio" onclick="selectIcon(this)" ondblclick="openWindow()">
+                <img src="../icons/CommandPrompt.png" alt="Francisco_DevOps.exe">
+                <div class="desktop-icon-label">Francisco_DevOps.exe</div>
+            </div>
+            
+            <div class="desktop-icon" id="icon-experience" onclick="selectIcon(this)" ondblclick="openAppWindow('experience-window')">
+                <img src="../icons/MyDocuments.png" alt="">
+                <div class="desktop-icon-label">Experience</div>
+            </div>
+            
+            <div class="desktop-icon" id="icon-trash" onclick="selectIcon(this)" ondblclick="playSystemSound('error')">
+                <img src="../icons/recycle.png" alt="Recycle Bin">
+                <div class="desktop-icon-label">Recycle Bin</div>
+            </div>
+            
+            <div class="desktop-icon" id="icon-linux" onclick="selectIcon(this)" ondblclick="startDualBoot('linux')">
+                <img src="../icons/tux.png" alt="Linux">
+                <div class="desktop-icon-label">Linux</div>
+            </div>
+        </div>
+
+        <!-- Main Window (Francisco_DevOps.exe) -->
+        <div class="window" id="main-window">
+            
+            <!-- Window Titlebar -->
+            <div class="window-titlebar" id="window-titlebar" ondblclick="toggleMaximize()">
+                <div class="window-title">
+                    <img src="../icons/CommandPrompt.png" alt="" style="width:16px; height:16px;">
+                    Francisco_DevOps.exe
+                </div>
+                <div class="window-controls">
+                    <button class="win-btn btn-minimize" onclick="minimizeWindow()" title="Minimize"></button>
+                    <button class="win-btn btn-maximize" onclick="toggleMaximize()" title="Maximize/Restore"></button>
+                    <button class="win-btn btn-close" onclick="closeWindow()" title="Close"></button>
+                </div>
+            </div>
+            
+            <!-- File Menu Bar -->
+            <div class="window-menu">
+                <div class="menu-item" onclick="playSystemSound('navigation')"><span>F</span>ile</div>
+                <div class="menu-item" onclick="playSystemSound('navigation')"><span>E</span>dit</div>
+                <div class="menu-item" onclick="playSystemSound('navigation')"><span>V</span>iew</div>
+                <div class="menu-item" onclick="toggleHelpModal()"><span>H</span>elp</div>
+                <a class="lang-link" href="../" hreflang="pt-BR" lang="pt-BR">Versão em português</a>
+            </div>
+            
+            <!-- Window Body -->
+            <div class="window-body">
+                <div class="window-inner">
+                    
+                    <!-- Left Column: Profile Card -->
+                    <div class="profile-panel outset-border">
+                        <!-- Profile Photo Frame -->
+                        <div class="avatar-frame inset-border">
+                            <img src="../profile.webp" alt="Francisco Junior">
+                        </div>
+                        
+                        <div class="profile-identity">
+                            <h1 class="profile-name">Francisco Junior</h1>
+                            <div class="profile-title">Cloud | DevOps | SRE</div>
+                        </div>
+                        
+                        <!-- Notepad Bio -->
+                        <div class="notepad-panel inset-border">
+                            <div class="notepad-header">
+                                <img src="../icons/Notepad.png" alt="">
+                                <span>bio.txt - Notepad</span>
+                            </div>
+                            <div class="notepad-menu">
+                                <div class="notepad-menu-item"><span>F</span>ile</div>
+                                <div class="notepad-menu-item"><span>E</span>dit</div>
+                                <div class="notepad-menu-item">F<span>o</span>rmat</div>
+                                <div class="notepad-menu-item"><span>H</span>elp</div>
+                            </div>
+                            <textarea class="notepad-textarea" spellcheck="false" aria-label="About Francisco Junior">I am looking for a DevOps, Cloud or SRE role.
+
+I have experience with Linux and Windows servers, monitoring, backup and automation.
+
+Degree: Software Engineering (UniFatecie), Dec 2026.
+Based in São José, SC, Brazil.</textarea>
+                        </div>
+                        
+                        <!-- Tech Stack Panel -->
+                        <div class="tech-stack-panel">
+                            <div class="panel-header">My Tools</div>
+                            <div class="tags-grid">
+                                <div class="tech-tag inset-border">Linux</div>
+                                <div class="tech-tag inset-border">Windows Server</div>
+                                <div class="tech-tag inset-border">Docker</div>
+                                <div class="tech-tag inset-border">Kubernetes</div>
+                                <div class="tech-tag inset-border">Terraform</div>
+                                <div class="tech-tag inset-border">GitHub Actions</div>
+                                <div class="tech-tag inset-border">Grafana</div>
+                                <div class="tech-tag inset-border">Zabbix</div>
+                                <div class="tech-tag inset-border">AWS</div>
+                                <div class="tech-tag inset-border">Azure</div>
+                                <div class="tech-tag inset-border">PowerShell</div>
+                                <div class="tech-tag inset-border">Bash</div>
+                                <div class="tech-tag inset-border">Proxmox VE</div>
+                                <div class="tech-tag inset-border">Veeam</div>
+                                <div class="tech-tag inset-border">Entra ID</div>
+                                <div class="tech-tag inset-border">PostgreSQL</div>
+                                <div class="tech-tag inset-border">MySQL</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Right Column: Navigation & Project folders -->
+                    <div class="links-panel">
+                        
+                        <!-- Resume Group -->
+                        <div class="section-group">
+                            <div class="section-title outset-border">
+                                <img src="../icons/MyDocuments.png" alt="" style="width:16px; height:16px;">
+                                Résumé
+                            </div>
+                            <div class="grid-links two-cols">
+                                <button type="button" class="xp-btn-link outset-border" onclick="openAppWindow('experience-window')">
+                                    <img src="../icons/MyDocuments.png" alt="" style="width:24px; height:24px;">
+                                    <span class="btn-details">
+                                        <span>Work experience</span>
+                                        <span class="btn-subtitle">Where I worked and what I did.</span>
+                                    </span>
+                                </button>
+                                <a href="../Resume_Francisco_Correa_Junior.pdf" target="_blank" rel="noopener" class="xp-btn-link outset-border" onclick="playSystemSound('click')">
+                                    <img src="../icons/Notepad.png" alt="" style="width:24px; height:24px;">
+                                    <span class="btn-details">
+                                        <span>Résumé in PDF</span>
+                                        <span class="btn-subtitle">Open or download the full version.</span>
+                                    </span>
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <!-- Projects Group -->
+                        <div class="section-group">
+                            <div class="section-title outset-border">
+                                <img src="../icons/FolderClosed.png" alt="" style="width:16px; height:16px;">
+                                Projects
+                            </div>
+                            <div class="grid-links two-cols">
+                                <button type="button" class="xp-btn-link outset-border" onclick="openAppWindow('nomavet-window')">
+                                    <img src="../icons/FolderOpened.png" alt="" style="width:24px; height:24px;">
+                                    <span class="btn-details">
+                                        <span>NomaVet</span>
+                                        <span class="btn-subtitle">Management system for veterinary clinics. See the screens.</span>
+                                    </span>
+                                </button>
+                                <button type="button" class="xp-btn-link outset-border" onclick="openAppWindow('cctv-window')">
+                                    <img src="../icons/SystemProperties.png" alt="" style="width:24px; height:24px;">
+                                    <span class="btn-details">
+                                        <span>Camera observability</span>
+                                        <span class="btn-subtitle">Grafana and Zabbix for more than 400 cameras.</span>
+                                    </span>
+                                </button>
+                                <a href="https://github.com/Franciscoafcj/terraform-azure-dev-environment" target="_blank" rel="noopener" class="xp-btn-link outset-border" onclick="playSystemSound('click')">
+                                    <img src="../icons/NetworkConnections.png" alt="" style="width:24px; height:24px;">
+                                    <span class="btn-details">
+                                        <span>Terraform Azure Dev Env</span>
+                                        <span class="btn-subtitle">Linux VM with Docker on Azure, tested in GitHub Actions.</span>
+                                    </span>
+                                </a>
+                                <a href="https://github.com/Franciscoafcj/PROJETO-kubernetes-1" target="_blank" rel="noopener" class="xp-btn-link outset-border" onclick="playSystemSound('click')">
+                                    <img src="../icons/ControlPanel.png" alt="" style="width:24px; height:24px;">
+                                    <span class="btn-details">
+                                        <span>Kubernetes Cluster (K3s)</span>
+                                        <span class="btn-subtitle">PHP and MySQL app on two nodes, with a persistent volume.</span>
+                                    </span>
+                                </a>
+                                <a href="https://github.com/Franciscoafcj/ad-user-creator-main" target="_blank" rel="noopener" class="xp-btn-link outset-border" onclick="playSystemSound('click')">
+                                    <img src="../icons/FolderClosed.png" alt="" style="width:24px; height:24px;">
+                                    <span class="btn-details">
+                                        <span>AD User Creator</span>
+                                        <span class="btn-subtitle">Creates Active Directory users from the browser.</span>
+                                    </span>
+                                </a>
+                                <a href="https://github.com/Franciscoafcj/AD-Monitor-Blocked-Users" target="_blank" rel="noopener" class="xp-btn-link outset-border" onclick="playSystemSound('click')">
+                                    <img src="../icons/CommandPrompt.png" alt="" style="width:24px; height:24px;">
+                                    <span class="btn-details">
+                                        <span>AD Lockout Monitor</span>
+                                        <span class="btn-subtitle">Detects locked accounts and shows where the lockout came from.</span>
+                                    </span>
+                                </a>
+                                <a href="https://franciscoafcj.github.io/lpic1-simulator/" target="_blank" rel="noopener" class="xp-btn-link outset-border" onclick="playSystemSound('click')">
+                                    <img src="../icons/HelpandSupport.png" alt="" style="width:24px; height:24px;">
+                                    <span class="btn-details">
+                                        <span>LPIC-1 Simulator</span>
+                                        <span class="btn-subtitle">Linux exam practice in the browser (in Portuguese).</span>
+                                    </span>
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <!-- Contact Links Group -->
+                        <div class="section-group">
+                            <div class="section-title outset-border">
+                                <img src="../icons/NetworkConnections.png" alt="" style="width:16px; height:16px;">
+                                Contact
+                            </div>
+                            <div class="grid-links three-cols">
+                                <!-- LinkedIn -->
+                                <a href="https://www.linkedin.com/in/franciscoafcj/" target="_blank" class="xp-btn-link outset-border" onclick="playSystemSound('click')">
+                                    <!-- LinkedIn Pixel Icon -->
+                                    <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <rect x="2" y="2" width="28" height="28" rx="3" fill="#0077b5"/>
+                                        <rect x="7" y="11" width="5" height="14" fill="#ffffff"/>
+                                        <circle cx="9.5" cy="6.5" r="3" fill="#ffffff"/>
+                                        <path d="M15,11 L15,25 L20,25 L20,18 C20,15 22,14 23.5,15.5 C24.5,16.5 24.5,18 24.5,19 L24.5,25 L29.5,25 L29.5,16 C29.5,12.5 27.5,11 24.5,11 C22.5,11 21,12 20,13 L20,11 Z" fill="#ffffff"/>
+                                    </svg>
+                                    <div class="btn-details">
+                                        <div>LinkedIn</div>
+                                        <div class="btn-subtitle">My professional profile.</div>
+                                    </div>
+                                </a>
+                                
+                                <!-- GitHub -->
+                                <a href="https://github.com/Franciscoafcj" target="_blank" class="xp-btn-link outset-border" onclick="playSystemSound('click')">
+                                    <!-- GitHub Pixel Icon -->
+                                    <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <rect x="2" y="2" width="28" height="28" rx="14" fill="#24292e"/>
+                                        <path d="M16,5 C9.9,5 5,9.9 5,16 C5,20.9 8.2,25 12.6,26.5 C13.1,26.6 13.3,26.3 13.3,26 C13.3,25.7 13.3,25 13.3,24.1 C10.2,24.8 9.6,22.8 9.6,22.8 C9.1,21.5 8.3,21.2 8.3,21.2 C7.3,20.5 8.4,20.5 8.4,20.5 C9.5,20.6 10.1,21.6 10.1,21.6 C11.1,23.3 12.7,22.8 13.3,22.5 C13.4,21.8 13.7,21.3 14,21 C11.5,20.7 8.9,19.7 8.9,15.4 C8.9,14.2 9.3,13.2 10.1,12.4 C10,12.1 9.6,11 10.2,9.6 C10.2,9.6 11.1,9.3 13.2,10.7 C14.1,10.5 15,10.4 16,10.4 C17,10.4 17.9,10.5 18.8,10.7 C20.9,9.3 21.8,9.6 21.8,9.6 C22.4,11 22,12.1 21.9,12.4 C22.7,13.2 23.1,14.2 23.1,15.4 C23.1,19.8 20.5,20.7 18,21 C18.4,21.3 18.7,22 18.7,23 C18.7,24.4 18.7,25.6 18.7,26 C18.7,26.3 18.9,26.6 19.4,26.5 C23.8,25 27,20.9 27,16 C27,9.9 22.1,5 16,5 Z" fill="#ffffff"/>
+                                    </svg>
+                                    <div class="btn-details">
+                                        <div>GitHub</div>
+                                        <div class="btn-subtitle">My repositories.</div>
+                                    </div>
+                                </a>
+                                
+                                <!-- Email -->
+                                <a href="mailto:franciscoafcj@gmail.com" class="xp-btn-link outset-border" onclick="playSystemSound('click')">
+                                    <!-- Email Pixel Icon -->
+                                    <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <rect x="2" y="6" width="28" height="20" rx="2" fill="#ffe070" stroke="#8c6a08" stroke-width="2"/>
+                                        <path d="M3,7 L16,17 L29,7" stroke="#8c6a08" stroke-width="2" fill="none"/>
+                                        <line x1="3" y1="25" x2="12" y2="16" stroke="#8c6a08" stroke-width="2"/>
+                                        <line x1="29" y1="25" x2="20" y2="16" stroke="#8c6a08" stroke-width="2"/>
+                                    </svg>
+                                    <div class="btn-details">
+                                        <div>Email</div>
+                                        <div class="btn-subtitle">franciscoafcj@gmail.com</div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+
+        <div class="window app-window" id="experience-window" data-title="Work experience" data-icon="../icons/MyDocuments.png" role="dialog" aria-label="Work experience">
+            <div class="window-titlebar">
+                <div class="window-title">
+                    <img src="../icons/MyDocuments.png" alt="" style="width:16px; height:16px;">
+                    Work experience
+                </div>
+                <div class="window-controls">
+                    <button class="win-btn btn-minimize" onclick="minimizeAppWindow('experience-window')" title="Minimize" aria-label="Minimize"></button>
+                    <button class="win-btn btn-close" onclick="closeAppWindow('experience-window')" title="Close" aria-label="Close"></button>
+                </div>
+            </div>
+            <div class="window-body doc-body">
+                <p class="doc-lead"><a href="../Resume_Francisco_Correa_Junior.pdf" target="_blank" rel="noopener">Open the résumé in PDF</a></p>
+                <section class="job outset-border">
+                    <h2>IT Technician</h2>
+                    <p class="job-meta">Self-employed, Florianópolis area, Brazil · Dec 2026 to present</p>
+                    <ul>
+                        <li>Computer maintenance, system reinstallation and part replacement for businesses and individuals.</li>
+                    </ul>
+                </section>
+                <section class="job outset-border">
+                    <h2>Junior IT Infrastructure Technician</h2>
+                    <p class="job-meta">Orsegups · Feb 2026 to Nov 2026</p>
+                    <ul>
+                        <li><b>Monitoring:</b> I tracked servers, systems and AWS applications in Grafana and handled incidents in Jira, from triage to root cause.</li>
+                        <li><b>Staging environment:</b> I set up Zabbix 7, Grafana, PostgreSQL and Nginx on an Ubuntu VM in Proxmox VE.</li>
+                        <li><b>Backup:</b> I ran regular disaster recovery tests with Veeam, following ISO 27001, and restored SQL Server databases.</li>
+                        <li><b>Automation:</b> I wrote PowerShell scripts with Microsoft Graph to assign licenses and groups in bulk.</li>
+                        <li><b>Linux, networking and security:</b> I helped manage CentOS and Red Hat servers, DNS with DNSSEC, certificates, UniFi Wi-Fi and Microsoft Entra ID.</li>
+                    </ul>
+                </section>
+                <section class="job outset-border">
+                    <h2>IT Support Technician I</h2>
+                    <p class="job-meta">ZOOMtecnologia, serving TRE-SP (São Paulo Electoral Court) · Aug 2024 to Oct 2025</p>
+                    <ul>
+                        <li>Remote support for court staff: operating systems, court systems (ODIN and SEI) and digital certificates.</li>
+                        <li>Routed tickets to the responsible teams.</li>
+                    </ul>
+                </section>
+                <section class="job outset-border">
+                    <h2>IT Support Technician</h2>
+                    <p class="job-meta">Pessoalize · Jan 2024 to Jul 2024</p>
+                    <ul>
+                        <li>First-line remote support for hardware, connectivity and network issues, with tickets tracked to resolution.</li>
+                    </ul>
+                </section>
+                <section class="job outset-border">
+                    <h2>After-Sales Intern (Telecom)</h2>
+                    <p class="job-meta">Intelbras · Dec 2020 to Mar 2022</p>
+                    <ul>
+                        <li>Tested and approved IP phones, PBX systems and two-way radios.</li>
+                        <li>Wrote guides and manuals published on the official wiki.</li>
+                    </ul>
+                </section>
+                <section class="job outset-border">
+                    <h2>IT Intern</h2>
+                    <p class="job-meta">São José City Hall, Brazil · Dec 2019 to Dec 2020</p>
+                    <ul>
+                        <li>Computer maintenance and support for city employees.</li>
+                    </ul>
+                </section>
+            </div>
+        </div>
+
+        <div class="window app-window" id="nomavet-window" data-title="NomaVet" data-icon="../icons/FolderOpened.png" role="dialog" aria-label="NomaVet">
+            <div class="window-titlebar">
+                <div class="window-title">
+                    <img src="../icons/FolderOpened.png" alt="" style="width:16px; height:16px;">
+                    NomaVet
+                </div>
+                <div class="window-controls">
+                    <button class="win-btn btn-minimize" onclick="minimizeAppWindow('nomavet-window')" title="Minimize" aria-label="Minimize"></button>
+                    <button class="win-btn btn-close" onclick="closeAppWindow('nomavet-window')" title="Close" aria-label="Close"></button>
+                </div>
+            </div>
+            <div class="window-body doc-body">
+                <p class="doc-lead">Management system for veterinary clinics and for vets who work in the field. It brings together scheduling, medical records, inventory, sales and finance.</p>
+                <figure class="shot inset-border"><img src="../projetos/nomavet-telas.webp" width="1280" height="735" loading="lazy" alt="NomaVet screen, in Portuguese, with the sales, purchasing, inventory, finance and reports modules"></figure>
+                <figure class="shot inset-border"><img src="../projetos/nomavet-login.webp" width="1248" height="650" loading="lazy" alt="NomaVet sign-in screen, in Portuguese"></figure>
+                <h2>How it is built</h2>
+                <ul>
+                    <li><b>Data separated by company:</b> the access rules live in the database itself (Row Level Security in PostgreSQL).</li>
+                    <li><b>Continuous integration:</b> GitHub Actions checks types, the build and more than 4,000 automated tests.</li>
+                    <li><b>Versioned database:</b> more than 90 migrations record every change to the structure.</li>
+                    <li><b>AI agents in development:</b> I coordinated Claude, Codex and Gemini in a queue, with a security agent reviewing every delivery.</li>
+                </ul>
+                <p><b>Technologies:</b> Next.js 15, React 19, TypeScript, Supabase, Docker and Vitest.</p>
+                <p><b>Status:</b> in development, running in a local environment. The code is private; I can walk you through it in a conversation. The interface is in Portuguese, and names were removed from the screens.</p>
+            </div>
+        </div>
+
+        <div class="window app-window" id="cctv-window" data-title="Camera observability" data-icon="../icons/SystemProperties.png" role="dialog" aria-label="Camera observability">
+            <div class="window-titlebar">
+                <div class="window-title">
+                    <img src="../icons/SystemProperties.png" alt="" style="width:16px; height:16px;">
+                    Camera observability
+                </div>
+                <div class="window-controls">
+                    <button class="win-btn btn-minimize" onclick="minimizeAppWindow('cctv-window')" title="Minimize" aria-label="Minimize"></button>
+                    <button class="win-btn btn-close" onclick="closeAppWindow('cctv-window')" title="Close" aria-label="Close"></button>
+                </div>
+            </div>
+            <div class="window-body doc-body">
+                <p class="doc-lead">Dashboard to track more than 400 cameras in a critical environment and check that recordings were kept for the period required by contract. Built at Orsegups.</p>
+                <h2>What I did</h2>
+                <ul>
+                    <li><b>Grafana dashboards</b> connected to MySQL and Zabbix, showing the status of cameras and recorders.</li>
+                    <li><b>SQL queries</b> with CTEs and window functions to calculate how long videos were kept.</li>
+                    <li><b>Docker network fix:</b> the internal container network conflicted with the physical one and kept Zabbix from reaching the recorders. I reworked the routing.</li>
+                    <li><b>Availability checks</b> over ICMP and the RTSP video port.</li>
+                </ul>
+                <p><b>Technologies:</b> Grafana 13, Zabbix, MySQL and Docker.</p>
+                <p>The client and network details are left out for confidentiality.</p>
+            </div>
+        </div>
+
+        <!-- Start Menu Popup -->
+        <div class="start-menu" id="start-menu" role="navigation" aria-label="Start Menu">
+            <div class="start-menu-header">
+                <div class="start-menu-avatar">
+                    <img src="../profile.webp" alt="Francisco Junior">
+                </div>
+                <div class="start-menu-user">Francisco Junior</div>
+            </div>
+            
+            <div class="start-menu-body">
+                <div class="start-menu-left">
+                    <div class="start-menu-left-title">Frequent Programs</div>
+                    
+                    <a class="start-menu-item" onclick="openWindow(); toggleStartMenu()">
+                        <img src="../icons/CommandPrompt.png" alt="" style="width:18px; height:18px;">
+                        <span>Francisco_DevOps.exe</span>
+                    </a>
+                    
+                    <a class="start-menu-item" onclick="focusNotepad(); toggleStartMenu()">
+                        <img src="../icons/Notepad.png" alt="" style="width:18px; height:18px;">
+                        <span>Notepad (bio.txt)</span>
+                    </a>
+                    
+                    <a class="start-menu-item" onclick="openAppWindow('experience-window'); toggleStartMenu()">
+                        <img src="../icons/MyDocuments.png" alt="" style="width:18px; height:18px;">
+                        <span>Work experience</span>
+                    </a>
+                    
+                    <a href="../Resume_Francisco_Correa_Junior.pdf" target="_blank" rel="noopener" class="start-menu-item">
+                        <img src="../icons/Notepad.png" alt="" style="width:18px; height:18px;">
+                        <span>Résumé in PDF</span>
+                    </a>
+                    
+                    <a href="https://github.com/Franciscoafcj?tab=repositories" target="_blank" class="start-menu-item">
+                        <!-- We keep GitHub vector icon as it's official and sharp -->
+                        <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:18px; height:18px; display:inline-block; vertical-align:middle; margin-right:4px;">
+                            <rect x="2" y="2" width="28" height="28" rx="14" fill="#000"/>
+                            <path d="M16,5 C9.9,5 5,9.9 5,16 C5,20.9 8.2,25 12.6,26.5 C13.1,26.6 13.3,26.3 13.3,26 C13.3,25.7 13.3,25 13.3,24.1 C10.2,24.8 9.6,22.8 9.6,22.8 C9.1,21.5 8.3,21.2 8.3,21.2 C7.3,20.5 8.4,20.5 8.4,20.5 C9.5,20.6 10.1,21.6 10.1,21.6 C11.1,23.3 12.7,22.8 13.3,22.5 C13.4,21.8 13.7,21.3 14,21 C11.5,20.7 8.9,19.7 8.9,15.4 C8.9,14.2 9.3,13.2 10.1,12.4 C10,12.1 9.6,11 10.2,9.6 C10.2,9.6 11.1,9.3 13.2,10.7 C14.1,10.5 15,10.4 16,10.4 C17,10.4 17.9,10.5 18.8,10.7 C20.9,9.3 21.8,9.6 21.8,9.6 C22.4,11 22,12.1 21.9,12.4 C22.7,13.2 23.1,14.2 23.1,15.4 C23.1,19.8 20.5,20.7 18,21 C18.4,21.3 18.7,22 18.7,23 C18.7,24.4 18.7,25.6 18.7,26 C18.7,26.3 18.9,26.6 19.4,26.5 C23.8,25 27,20.9 27,16 C27,9.9 22.1,5 16,5 Z" fill="#ffffff"/>
+                        </svg>
+                        <span>GitHub Repositories</span>
+                    </a>
+                </div>
+                
+                <div class="start-menu-right">
+                    <a href="#" onclick="openWindow(); toggleStartMenu()" class="start-menu-right-item">
+                        <img src="../icons/MyDocuments.png" alt="" style="width:16px; height:16px;">
+                        My Documents
+                    </a>
+                    
+                    <a href="https://www.linkedin.com/in/franciscoafcj/" target="_blank" class="start-menu-right-item">
+                        <img src="../icons/ControlPanel.png" alt="" style="width:16px; height:16px;">
+                        Control Panel
+                    </a>
+                    
+                    <a href="#" onclick="toggleHelpModal(); toggleStartMenu()" class="start-menu-right-item">
+                        <img src="../icons/HelpandSupport.png" alt="" style="width:16px; height:16px;">
+                        Help and Support
+                    </a>
+                </div>
+            </div>
+            
+            <div class="start-menu-footer">
+                <button class="start-footer-btn" onclick="shutdownSystem()">
+                    <img src="../icons/Logout.png" alt="" style="width:16px; height:16px;">
+                    Log Off
+                </button>
+                <button class="start-footer-btn" onclick="shutdownSystem()">
+                    <img src="../icons/Shutdown.png" alt="" style="width:16px; height:16px;">
+                    Turn Off
+                </button>
+            </div>
+        </div>
+
+        <!-- Taskbar -->
+        <div class="taskbar">
+            <!-- Start button -->
+            <button class="start-btn" id="start-btn" onclick="toggleStartMenu()">
+                <!-- Windows XP flag representation -->
+                <svg class="start-logo" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Red piece -->
+                    <path d="M2,4 Q7,2 11,5 L11,14 Q7,11 2,13 Z" fill="#ca3713"/>
+                    <!-- Green piece -->
+                    <path d="M13,5 Q17,2 22,4 L22,13 Q17,11 13,14 Z" fill="#5eaf5e"/>
+                    <!-- Blue piece -->
+                    <path d="M2,14 Q7,12 11,15 L11,23 Q7,20 2,22 Z" fill="#0f3db4"/>
+                    <!-- Yellow piece -->
+                    <path d="M13,15 Q17,12 22,14 L22,22 Q17,20 13,23 Z" fill="#ffe070"/>
+                </svg>
+                start
+            </button>
+            
+            <!-- Active Tasks running tabs -->
+            <div class="taskbar-tasks" id="taskbar-tasks">
+                <button class="taskbar-tab active" id="taskbar-tab-window" onclick="toggleMinimizeFromTaskbar()">
+                    <img src="../icons/CommandPrompt.png" alt="" style="width:14px; height:14px;">
+                    <span>Francisco_DevOps.exe</span>
+                </button>
+            </div>
+            
+            <!-- System Tray -->
+            <div class="system-tray">
+                <a class="tray-lang" href="../" hreflang="pt-BR" title="Versão em português" aria-label="Versão em português" lang="pt-BR">EN</a>
+                <div class="tray-icons">
+                    <img class="tray-icon" src="../icons/NetworkConnections.png" alt="" title="Local Area Connection" style="width:14px; height:14px;">
+                    <img class="tray-icon" id="tray-audio-toggle" src="../icons/Volume.png" alt="" onclick="toggleAudioMute()" title="System sounds" style="width:14px; height:14px;">
+                </div>
+                <!-- Time clock -->
+                <div class="clock" id="tray-clock">18:00</div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Help Dialog Modal -->
+    <div id="help-modal" class="window help-modal">
+        <div class="window-titlebar">
+            <div class="window-title">
+                <img src="../icons/HelpandSupport.png" alt="" style="width:16px; height:16px;">
+                System Help
+            </div>
+            <div class="window-controls">
+                <button class="win-btn btn-close" onclick="toggleHelpModal()"></button>
+            </div>
+        </div>
+        <div class="window-body" style="background: #ece9d8; padding: 15px;">
+            <p style="font-size:12px; margin-bottom: 10px; font-weight:bold;">Welcome to the XP Portfolio!</p>
+            <p style="margin-bottom: 8px;">Tips:</p>
+            <ul style="margin-left: 15px; margin-bottom: 15px; line-height: 1.4;">
+                <li>Drag the <b>Francisco_DevOps.exe</b> window by its blue bar.</li>
+                <li>Open the <b>Linux</b> icon and type <b>help</b> in the terminal to see the commands.</li>
+                <li>Double-click the desktop icons to reopen closed windows.</li>
+                <li>Use the <b>Start</b> menu for direct links.</li>
+            </ul>
+            <button class="outset-border" onclick="toggleHelpModal()" style="padding: 4px 15px; display:block; margin: 0 auto; background:#ece9d8; cursor:pointer; font-weight:bold;">Close</button>
+        </div>
+    </div>
+    </div> <!-- end of xp-system-wrapper -->
+
+    <!-- Boot Screen Wrapper -->
+    <div id="boot-screen-wrapper" style="display: none;">
+        <!-- GRUB Bootloader Menu -->
+        <div id="grub-screen" style="display: none;">
+            <div class="grub-title">GNU GRUB  version 2.06</div>
+            <div class="grub-help">
+                Use the &uparrow; and &downarrow; keys to select which entry is highlighted.<br>
+                Press enter to boot the selected OS, 'e' to edit the commands before booting<br>
+                or 'c' for a command-line.
+            </div>
+            <div class="grub-menu-box inset-border">
+                <div class="grub-menu-item selected" id="grub-opt-linux">* Artix Linux (Sway WM)</div>
+                <div class="grub-menu-item" id="grub-opt-win">&nbsp;&nbsp;Windows XP Professional (Luna Blue)</div>
+            </div>
+            <div class="grub-footer">
+                The highlighted entry will be executed automatically in <span id="grub-countdown">3</span>s.
+            </div>
+        </div>
+
+        <!-- Boot Console Output -->
+        <div id="boot-console" style="display: none;">
+            <div class="console-lines" id="console-lines-container"></div>
+        </div>
+
+        <!-- Windows XP Loading Screen -->
+        <div id="xp-loading-screen" style="display: none;">
+            <div class="xp-loading-container">
+                <!-- Retro Flag Logo -->
+                <svg class="xp-logo-flag" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M2,4 Q7,2 11,5 L11,14 Q7,11 2,13 Z" fill="#ca3713"/>
+                    <path d="M13,5 Q17,2 22,4 L22,13 Q17,11 13,14 Z" fill="#5eaf5e"/>
+                    <path d="M2,14 Q7,12 11,15 L11,23 Q7,20 2,22 Z" fill="#0f3db4"/>
+                    <path d="M13,15 Q17,12 22,14 L22,22 Q17,20 13,23 Z" fill="#ffe070"/>
+                </svg>
+                <div class="xp-loading-title">Microsoft Windows<span>XP</span></div>
+                <div class="xp-loading-bar inset-border">
+                    <div class="xp-loading-progress" id="xp-loading-progress-bar">
+                        <div class="xp-progress-block"></div>
+                        <div class="xp-progress-block"></div>
+                        <div class="xp-progress-block"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Linux Tiling Desktop Environment Wrapper -->
+    <div id="linux-desktop-wrapper" style="display: none;">
+        
+        <!-- Polybar Status Bar -->
+        <div class="polybar">
+            <div class="polybar-left">
+                <span class="polybar-ws">[N]</span>
+                <span class="polybar-ws active">1</span>
+                <span class="polybar-ws">2</span>
+                <span class="polybar-item separator">|</span>
+                <span class="polybar-item font-green">screen_record o</span>
+            </div>
+            <div class="polybar-center">
+                <span class="polybar-stat"><span class="font-cyan">CPU</span> 18.8%</span>
+                <span class="polybar-stat separator">|</span>
+                <span class="polybar-stat font-pink">67°C</span>
+                <span class="polybar-stat separator">|</span>
+                <span class="polybar-stat"><span class="font-cyan">MEM</span> 47.2%</span>
+                <span class="polybar-stat separator">|</span>
+                <span class="polybar-stat"><span class="font-cyan">DISK</span> 17.6%</span>
+                <span class="polybar-stat separator">|</span>
+                <span class="polybar-stat font-yellow">1*</span>
+                <span class="polybar-stat separator">|</span>
+                <span class="polybar-stat font-green">100%</span>
+                <span class="polybar-stat separator">|</span>
+                <span class="polybar-stat font-cyan">156 KiB/s &darr;</span>
+                <span class="polybar-stat separator">|</span>
+                <span class="polybar-stat font-cyan">156 KiB/s &uarr;</span>
+                <span class="polybar-stat separator">|</span>
+                <span class="polybar-stat">[1]</span>
+            </div>
+            <div class="polybar-right">
+                <span class="polybar-item font-pink">VOL 44%</span>
+                <span class="polybar-item separator">|</span>
+                <span class="polybar-item font-green">BAT 99%</span>
+                <span class="polybar-item separator">|</span>
+                <span class="polybar-clock" id="linux-clock">11:50:54 PM</span>
+                <span class="polybar-item separator">|</span>
+                <span class="polybar-date" id="linux-date">Sat 06/06/26</span>
+            </div>
+        </div>
+
+        <!-- Sway WM Workspace Grid -->
+        <div class="linux-workspace">
+            
+            <!-- Column 1: Terminal, Brain, Sensors, Player -->
+            <div class="linux-col col-1">
+                
+                <!-- Tile 1: Terminal Console -->
+                <div class="linux-tile flex-fill" style="--i: 0">
+                    <div class="tile-header">Terminal Console - francisco@artix:~</div>
+                    <div class="tile-body terminal-body" onclick="focusLinuxTerminal()">
+                        <div class="terminal-history" id="linux-terminal-history">
+                            <span class="terminal-log">gsr info: gsr_kms_client_init: setting up connection to /usr/bin/gsr-kms-server</span><br>
+                            <span class="terminal-log">gsr info: gsr_kms_client_init: waiting for server to connect</span><br>
+                            <span class="terminal-log">kms server info: connecting to the client</span><br>
+                            <span class="terminal-log">gsr info: gsr_kms_client_init: successful!</span><br>
+                            <span class="terminal-log">gsr info: using socketpair</span><br>
+                            <span class="terminal-log">gsr info: using h264 encoder</span><br>
+                            <span class="terminal-log font-pink">[libx264 @ 0x559b54b4e900] profile High - 1 ref - deblock=1:-1:-1</span><br>
+                            <span class="terminal-log">update fps: 60, damage fps: 60</span><br>
+                        </div>
+                        <div class="terminal-input-line">
+                            <span class="terminal-prompt">francisco ~ ($)</span>
+                            <input type="text" id="linux-terminal-input" class="terminal-input" autocomplete="off" spellcheck="false" onkeydown="handleLinuxTerminalKey(event)">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tile 2: Prefrontal Cortex (Brain ASCII) -->
+                <div class="linux-tile" style="--i: 1">
+                    <div class="tile-header">[Prefrontal cortex]</div>
+                    <div class="tile-body ascii-body font-pink text-center">
+<pre class="ascii-brain">
+        _----~~----_
+       /            \
+     /   _..---.._   \
+    /  .'  _..._  '.  \
+   |  /  .'     '.  \  |
+   | |  /   _._   \  | |
+   | | |   /   \   | | |
+   | | |  |     |  | | |
+   | |  \  \___/  /  | |
+    \  '.  '---'  .'  /
+     \   `'-...-'`   /
+       '-------------'
+</pre>
+                    </div>
+                </div>
+
+                <!-- Tile 3: Somatosensory Cortex (Hardware Temps) -->
+                <div class="linux-tile" style="--i: 2">
+                    <div class="tile-header">[Somatosensory Cortex]</div>
+                    <div class="tile-body scroll-y font-pink font-mono" style="max-height: 120px;">
+                        <div class="sensor-row"><span>ACPITZ_TEMP1</span><span class="font-yellow">66°C</span></div>
+                        <div class="sensor-row"><span>ACPITZ_TEMP2</span><span class="font-green">27°C</span></div>
+                        <div class="sensor-row"><span>CORETEMP_CORE_0</span><span class="font-yellow">63°C</span></div>
+                        <div class="sensor-row"><span>CORETEMP_CORE_1</span><span class="font-green">52°C</span></div>
+                        <div class="sensor-row"><span>CORETEMP_CORE_2</span><span class="font-green">51°C</span></div>
+                        <div class="sensor-row"><span>CORETEMP_CORE_3</span><span class="font-green">55°C</span></div>
+                        <div class="sensor-row"><span>CORETEMP_CORE_4</span><span class="font-green">53°C</span></div>
+                        <div class="sensor-row"><span>CORETEMP_CORE_5</span><span class="font-yellow">58°C</span></div>
+                        <div class="sensor-row"><span>CORETEMP_PACKAGE_ID_0</span><span class="font-yellow">63°C</span></div>
+                        <div class="sensor-row"><span>MT7921_PHY0_TEMP1</span><span class="font-green">42°C</span></div>
+                    </div>
+                </div>
+
+                <!-- Tile 4: Vosza Media Player -->
+                <div class="linux-tile" style="--i: 3">
+                    <div class="tile-header">Vosza Music Player</div>
+                    <div class="tile-body media-body">
+                        <div class="media-art inset-border">
+                            <div class="vinyl-record" id="vinyl-rec"></div>
+                            <span class="media-title">Vosza Synth</span>
+                        </div>
+                        <div class="media-info">
+                            <div class="track-title font-pink">Renastered Vers</div>
+                            <div class="track-artist">VOSZA</div>
+                            <div class="media-controls">
+                                <button class="media-btn font-green" onclick="playMusicSynth()">&#9658; Play</button>
+                                <button class="media-btn font-pink" onclick="stopMusicSynth()">&#9632; Stop</button>
+                            </div>
+                            <div class="media-progress-bar">
+                                <div class="media-progress" id="media-progress-inner"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Column 2: Face ASCII, Resources, Network -->
+            <div class="linux-col col-2">
+                
+                <!-- Tile 5: Visual Cortex (ASCII Face) -->
+                <div class="linux-tile flex-fill" style="--i: 4">
+                    <div class="tile-header">[Visual cortex]</div>
+                    <div class="tile-body ascii-body font-cyan text-center">
+<pre class="ascii-face">
+     .--------------------------------------.
+    /  .-..-..-..-..-..-..-..-..-..-..-..-.  \
+   |  /   \   \   \   \   \   \   \   \   \ \  |
+   | |     |   |   |   |   |   |   |   |   | | |
+   | |     |   |   |   |   |   |   |   |   | | |
+   |  \   /   /   /   /   /   /   /   /   / /  |
+    \  '-''-''-''-''-''-''-''-''-''-''-''-'  /
+     '--------------------------------------'
+</pre>
+                    </div>
+                </div>
+
+                <!-- Tile 6: Hippocampus (Resource usage bars) -->
+                <div class="linux-tile" style="--i: 5">
+                    <div class="tile-header">[Hippocampus] - Resources</div>
+                    <div class="tile-body font-mono">
+                        <div class="res-bar-container">
+                            <div class="res-bar-label">Memory</div>
+                            <div class="res-bar inset-border">
+                                <div class="res-progress font-cyan" style="width: 46.8%;">46.8% (7.19/15.34 GiB)</div>
+                            </div>
+                        </div>
+                        <div class="res-bar-container">
+                            <div class="res-bar-label">Swap</div>
+                            <div class="res-bar inset-border">
+                                <div class="res-progress font-pink" style="width: 0%;">0.0% (0.00/16.00 GiB)</div>
+                            </div>
+                        </div>
+                        <div class="res-bar-container">
+                            <div class="res-bar-label">Storage (/)</div>
+                            <div class="res-bar inset-border">
+                                <div class="res-progress font-green" style="width: 17.6%;">17.6% (79.52/451.65 GiB)</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tile 7: Device Network wlan0 -->
+                <div class="linux-tile" style="--i: 6">
+                    <div class="tile-header">DEVICE: wlan0</div>
+                    <div class="tile-body font-mono font-cyan">
+                        <div class="sensor-row"><span class="font-green">[UP] [UP]</span><span>WiFi Connected</span></div>
+                        <div class="sensor-row"><span>IP:</span><span>192.168.1.3/24</span></div>
+                        <div class="sensor-row"><span>Gateway:</span><span>192.168.1.1</span></div>
+                        <div class="sensor-row"><span>DNS:</span><span>8.8.8.8</span></div>
+                        <div class="sensor-row"><span>Speed:</span><span>&darr; 80 Mbps  &uarr; 30 Mbps</span></div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Column 3: Neofetch, CV Resume, Bluetooth, Control -->
+            <div class="linux-col col-3">
+                
+                <!-- Tile 8: System Info (Neofetch) -->
+                <div class="linux-tile" style="--i: 7">
+                    <div class="tile-header">System Info (Neofetch)</div>
+                    <div class="tile-body neofetch-body font-mono">
+                        <div class="neofetch-row"><span class="font-pink">USER:</span><span>francisco</span></div>
+                        <div class="neofetch-row"><span class="font-pink">OS:</span><span>Artix Linux x86_64</span></div>
+                        <div class="neofetch-row"><span class="font-pink">Kernel:</span><span>7.0.10-zen1-1-zen</span></div>
+                        <div class="neofetch-row"><span class="font-pink">Packages:</span><span>874 (pacman)</span></div>
+                        <div class="neofetch-row"><span class="font-pink">WM:</span><span>Sway (Wayland)</span></div>
+                        <div class="neofetch-row"><span class="font-pink">Shell:</span><span>bash 5.1.16</span></div>
+                    </div>
+                </div>
+
+                <!-- Tile 9: Curriculum Vitae (The SRE / DevOps Resume) -->
+                <div class="linux-tile flex-fill" style="--i: 8">
+                    <div class="tile-header">[Curriculum Vitae - francisco_cv.md]</div>
+                    <div class="tile-body cv-body scroll-y font-mono">
+                        <h2 class="font-green"># FRANCISCO JUNIOR</h2>
+                        <h4 class="font-pink">## Cloud | DevOps | SRE</h4>
+                        <p class="font-cyan">----------------------------------------</p>
+                        
+                        <p><a href="../Resume_Francisco_Correa_Junior.pdf" target="_blank" rel="noopener" class="font-cyan">[Download résumé in PDF]</a></p>
+                        
+                        <h3 class="font-yellow">### Summary</h3>
+                        <p>I work with IT infrastructure: Linux and Windows servers, monitoring, backup and automation. I am looking for a DevOps, Cloud or SRE role.</p>
+                        
+                        <h3 class="font-yellow">### Experience</h3>
+                        <div class="cv-project">
+                            <strong class="font-green">IT Technician</strong><br>
+                            <span class="btn-subtitle">Self-employed · Dec 2026 to present</span>
+                            <ul><li>Computer maintenance and system reinstallation for businesses and individuals.</li></ul>
+                        </div>
+                        <div class="cv-project">
+                            <strong class="font-green">Junior IT Infrastructure Technician</strong><br>
+                            <span class="btn-subtitle">Orsegups · Feb 2026 to Nov 2026</span>
+                            <ul><li>Monitoring with Grafana and incident handling in Jira.</li><li>Staging environment with Zabbix 7, Grafana and PostgreSQL on Proxmox VE.</li><li>Disaster recovery tests with Veeam (ISO 27001).</li><li>Automation with PowerShell and Microsoft Graph.</li></ul>
+                        </div>
+                        <div class="cv-project">
+                            <strong class="font-green">IT Support Technician I</strong><br>
+                            <span class="btn-subtitle">ZOOMtecnologia, serving TRE-SP (São Paulo Electoral Court) · Aug 2024 to Oct 2025</span>
+                            <ul><li>Remote support: operating systems, court systems (ODIN and SEI) and digital certificates.</li></ul>
+                        </div>
+                        <div class="cv-project">
+                            <strong class="font-green">IT Support Technician</strong><br>
+                            <span class="btn-subtitle">Pessoalize · Jan 2024 to Jul 2024</span>
+                            <ul><li>First-line remote support for hardware and network tickets.</li></ul>
+                        </div>
+                        <div class="cv-project">
+                            <strong class="font-green">After-Sales Intern (Telecom)</strong><br>
+                            <span class="btn-subtitle">Intelbras · Dec 2020 to Mar 2022</span>
+                            <ul><li>IP telephony testing and manuals for the official wiki.</li></ul>
+                        </div>
+
+                        <h3 class="font-yellow">### Skills</h3>
+                        <ul>
+                            <li><strong class="font-pink">Systems:</strong> Linux (Ubuntu, CentOS, Red Hat), Windows Server, Proxmox VE</li>
+                            <li><strong class="font-pink">Observability:</strong> Grafana, Zabbix</li>
+                            <li><strong class="font-pink">Containers:</strong> Docker, Kubernetes (K3s)</li>
+                            <li><strong class="font-pink">IaC and CI/CD:</strong> Terraform, GitHub Actions, GitLab CI</li>
+                            <li><strong class="font-pink">Cloud and identity:</strong> AWS, Azure, Microsoft Entra ID</li>
+                            <li><strong class="font-pink">Automation:</strong> PowerShell, Bash</li>
+                            <li><strong class="font-pink">Data and backup:</strong> PostgreSQL, MySQL, Veeam</li>
+                        </ul>
+                        
+                        <h3 class="font-yellow">### Projects</h3>
+                        <div class="cv-project">
+                            <strong class="font-green">NomaVet</strong><br>
+                            <span class="btn-subtitle">Management system for veterinary clinics, with more than 4,000 automated tests. Private code.</span>
+                        </div>
+                        <div class="cv-project">
+                            <strong class="font-green">Camera observability</strong><br>
+                            <span class="btn-subtitle">Grafana, Zabbix and SQL to track more than 400 cameras.</span>
+                        </div>
+                        <div class="cv-project">
+                            <strong class="font-green">Terraform Azure Dev Env</strong><br>
+                            <span class="btn-subtitle">Linux VM with Docker on Azure, tested in GitHub Actions.</span><br>
+                            <a href="https://github.com/Franciscoafcj/terraform-azure-dev-environment" target="_blank" rel="noopener" class="font-cyan">[Open]</a>
+                        </div>
+                        <div class="cv-project">
+                            <strong class="font-green">Kubernetes Cluster (K3s)</strong><br>
+                            <span class="btn-subtitle">PHP and MySQL app on two nodes, with a persistent volume.</span><br>
+                            <a href="https://github.com/Franciscoafcj/PROJETO-kubernetes-1" target="_blank" rel="noopener" class="font-cyan">[Open]</a>
+                        </div>
+                        <div class="cv-project">
+                            <strong class="font-green">AD User Creator</strong><br>
+                            <span class="btn-subtitle">Creates Active Directory users from the browser.</span><br>
+                            <a href="https://github.com/Franciscoafcj/ad-user-creator-main" target="_blank" rel="noopener" class="font-cyan">[Open]</a>
+                        </div>
+                        <div class="cv-project">
+                            <strong class="font-green">AD Lockout Monitor</strong><br>
+                            <span class="btn-subtitle">Detects locked accounts and shows where the lockout came from.</span><br>
+                            <a href="https://github.com/Franciscoafcj/AD-Monitor-Blocked-Users" target="_blank" rel="noopener" class="font-cyan">[Open]</a>
+                        </div>
+                        <div class="cv-project">
+                            <strong class="font-green">LPIC-1 Simulator</strong><br>
+                            <span class="btn-subtitle">Linux exam practice in the browser (in Portuguese).</span><br>
+                            <a href="https://franciscoafcj.github.io/lpic1-simulator/" target="_blank" rel="noopener" class="font-cyan">[Open]</a>
+                        </div>
+
+                        <h3 class="font-yellow">### Education</h3>
+                        <p>Bachelor's degree in Software Engineering, UniFatecie (Dec 2026)</p>
+                    </div>
+                </div>
+
+                <!-- Tile 10: SONAR Controller & Reboot Button -->
+                <div class="linux-tile" style="--i: 9">
+                    <div class="tile-header">[D] CONTROLLER: SONAR</div>
+                    <div class="tile-body sonar-body font-mono">
+                        <div class="sonar-controls">
+                            <span class="sonar-btn font-green inset-border">Power: ON</span>
+                            <span class="sonar-btn font-pink inset-border">Discoverable</span>
+                        </div>
+                        <div class="sonar-device font-cyan">
+                            <span>Headphones: Boult Audio Airbass</span>
+                            <span class="font-green">80% [Connected]</span>
+                        </div>
+                        <div class="reboot-panel">
+                            <button class="reboot-btn outset-border" onclick="rebootToWindows()">
+                                <span class="font-pink">&#9889;</span> Reboot to Windows XP
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Scripts section for system interactions -->
+    <script src="../script.js"></script>
+</body>
+</html>
