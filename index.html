@@ -6,7 +6,7 @@
     <title>Francisco_DevOps.exe - Portfólio XP</title>
     
     <!-- Meta Tags SEO -->
-    <meta name="description" content="Portfólio interativo de Francisco Junior - Cloud | DevOps | SRE no estilo clássico do Windows XP.">
+    <meta name="description" content="Portfólio interativo de Francisco Junior - infraestrutura de TI, Cloud, DevOps e observabilidade, no estilo do Windows XP.">
     <meta name="keywords" content="DevOps, SRE, Cloud, Windows XP, Retro, Portfólio, Kubernetes, Docker, Terraform">
     <meta name="author" content="Francisco Junior">
     
@@ -29,6 +29,11 @@
             <div class="desktop-icon" id="icon-portfolio" onclick="selectIcon(this)" ondblclick="openWindow()">
                 <img src="icons/CommandPrompt.png" alt="Francisco_DevOps.exe">
                 <div class="desktop-icon-label">Francisco_DevOps.exe</div>
+            </div>
+            
+            <div class="desktop-icon" id="icon-experience" onclick="selectIcon(this)" ondblclick="openAppWindow('experience-window')">
+                <img src="icons/MyDocuments.png" alt="">
+                <div class="desktop-icon-label">Experiência</div>
             </div>
             
             <div class="desktop-icon" id="icon-trash" onclick="selectIcon(this)" ondblclick="playSystemSound('error')">
@@ -94,50 +99,35 @@
                                 <div class="notepad-menu-item"><span>F</span>ormatar</div>
                                 <div class="notepad-menu-item"><span>A</span>juda</div>
                             </div>
-                            <textarea class="notepad-textarea" spellcheck="false">bio.txt - Bloco de notas
--------------------------
-Francisco Junior
-Cloud | DevOps | SRE
+                            <textarea class="notepad-textarea" spellcheck="false" aria-label="Bio de Francisco Junior">Busco uma vaga em DevOps, Cloud ou SRE.
 
-Engenheiro de Software em formação. Focado em automatizar infraestruturas, orquestrar containers e criar soluções resilientes.
+Tenho experiência com servidores Linux e Windows, monitoramento, backup e automação.
 
-© 2026 Francisco Junior. Todos os direitos reservados.</textarea>
+Formação: Engenharia de Software (UniFatecie), dez/2026.
+Local: São José, SC.</textarea>
                         </div>
                         
                         <!-- Tech Stack Panel -->
                         <div class="tech-stack-panel">
                             <div class="panel-header">Minhas Ferramentas</div>
                             <div class="tags-grid">
-                                <div class="tech-tag inset-border" title="Linux OS">
-                                    <!-- Linux Logo Icon -->
-                                    <svg viewBox="0 0 16 16" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M8 0a8 8 0 0 0-8 8c0 3.5 2.25 6.4 5.5 7.5.4.1.5-.2.5-.4v-1.4c-2.2.5-2.7-1.1-2.7-1.1-.4-1-1-1.3-1-1.3-.7-.5.1-.5.1-.5.8.1 1.2.8 1.2.8.7 1.2 1.9.9 2.3.7.1-.5.3-.9.5-1.1-1.8-.2-3.6-.9-3.6-4 0-.9.3-1.6.8-2.2-.1-.2-.4-1 .1-2.1 0 0 .7-.2 2.2.8a7.7 7.7 0 0 1 4 0c1.5-1 2.2-.8 2.2-.8.5 1.1.2 1.9.1 2.1.5.6.8 1.3.8 2.2 0 3.1-1.9 3.7-3.7 3.9.3.3.6.8.6 1.6v2.4c0 .2.1.5.6.4A8 8 0 0 0 16 8a8 8 0 0 0-8-8z"/></svg>
-                                    Linux
-                                </div>
-                                <div class="tech-tag inset-border" title="Docker Containerization">
-                                    <!-- Docker Cloud Icon -->
-                                    <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M13.983 11.078h2.119c.102 0 .186-.083.186-.185V8.902c0-.102-.084-.186-.186-.186h-2.119c-.103 0-.186.084-.186.186v1.99c0 .103.083.186.186.186zm-2.95 0h2.118c.103 0 .187-.083.187-.185V8.902c0-.102-.084-.186-.187-.186h-2.118c-.103 0-.186.084-.186.186v1.99c0 .103.083.186.186.186zm-2.935 0h2.119c.102 0 .185-.083.185-.185V8.902c0-.102-.083-.186-.185-.186H8.098c-.102 0-.185.084-.185.186v1.99c0 .103.083.186.185.186zm-2.964 0h2.119c.102 0 .185-.083.185-.185V8.902c0-.102-.083-.186-.185-.186H5.134c-.102 0-.185.084-.185.186v1.99c0 .103.083.186.185.186zm2.964-3.09h2.119c.102 0 .185-.083.185-.185V5.814c0-.103-.083-.186-.185-.186H8.098c-.102 0-.185.083-.185.186v1.99c0 .102.083.185.185.185zm-2.964 0h2.119c.102 0 .185-.083.185-.185V5.814c0-.103-.083-.186-.185-.186H5.134c-.102 0-.185.083-.185.186v1.99c0 .102.083.185.185.185zm5.914 0h2.119c.102 0 .186-.083.186-.185V5.814c0-.103-.084-.186-.186-.186h-2.119c-.103 0-.186.083-.186.186v1.99c0 .102.083.185.186.185zm2.95 0h2.118c.103 0 .187-.083.187-.185V5.814c0-.103-.084-.186-.187-.186h-2.118c-.103 0-.186.083-.186.186v1.99c0 .102.083.185.186.185zm-2.95-3.09h2.118c.103 0 .187-.083.187-.185V2.736c0-.103-.084-.186-.187-.186h-2.118c-.103 0-.186.083-.186.186v1.99c0 .102.083.185.186.185zm-9.878 9.27c0 4.586 3.73 8.302 8.314 8.302 4.107 0 7.532-2.974 8.205-6.885.66 0 1.32-.015 1.98-.015a.434.434 0 00.444-.33c.895-3.14 1.155-4.485-2.025-5.325-.23-.06-.43-.075-.63-.075-.12.015-.224-.045-.254-.15-.478-1.726-1.576-3.047-3.265-3.797-.104-.045-.15-.12-.134-.24.164-.99.074-1.95-.299-2.866a.4.4 0 00-.478-.255c-.716.15-1.388.465-1.999.87-.12.075-.224.06-.314-.045C10.748.868 9.27.148 7.643.028a.465.465 0 00-.493.315c-.477 1.636-.298 3.197.463 4.637.074.135.045.21-.09.285-1.478.78-2.523 1.95-3.12 3.482-.045.105-.12.135-.224.09A4.757 4.757 0 002.395 8.24a.432.432 0 00-.389.285 10.999 10.999 0 00-.671 2.372c-.045.225.134.42.358.42h.388c.075 0 .135-.045.15-.12.358-1.785 1.254-3.212 2.687-4.247.075-.06.15-.045.21.03.357.54.746 1.05 1.163 1.545.06.075.045.165-.015.225-.97.945-1.657 2.086-2.045 3.391-.03.105-.104.135-.209.135H2.47c-.15 0-.254.105-.254.255v1.275c0 .15.104.255.254.255h1.568c.104 0 .179-.045.209-.135.194-.645.478-1.245.85-1.8.06-.09.15-.09.21-.015.343.435.731.84 1.15 1.2a.157.157 0 010 .24c-.732.75-1.27 1.62-1.598 2.61-.03.105-.104.135-.209.135H2.47c-.15 0-.254.105-.254.255v1.275c0 .15.104.255.254.255h1.568c.104 0 .179-.045.209-.135.075-.24.164-.48.269-.705.045-.09.134-.105.194-.03.627.765 1.388 1.365 2.269 1.77.09.045.104.12.06.21-.388.855-.94 1.56-1.642 2.145-.075.06-.075.15-.015.21.284.285.582.555.896.81a.155.155 0 00.224-.015c1.074-1.005 1.895-2.22 2.418-3.6.03-.09.104-.12.194-.075.821.375 1.687.6 2.613.66a.187.187 0 01.18.195v1.98c0 .15.104.255.253.255h1.27c.149 0 .253-.105.253-.255V18.15c0-.12.06-.18.18-.165.955.12 1.91.075 2.837-.135.09-.03.15.015.194.09.522 1.05 1.254 1.95 2.18 2.67.074.06.164.045.224-.03.298-.33.582-.675.85-1.02a.172.172 0 00-.03-.24c-.88-1.005-1.463-2.19-1.732-3.51-.03-.105.015-.165.12-.18 1.134-.15 2.224-.555 3.194-1.185.09-.06.164-.03.209.06.328.675.761 1.29 1.284 1.83.06.06.15.06.209 0 .388-.375.746-.78 1.075-1.2a.157.157 0 00-.03-.24c-.896-.795-1.567-1.755-1.999-2.835-.045-.105 0-.165.1-.18 1.254-.255 2.418-.84 3.418-1.68.075-.06.164-.045.21.03.298.435.642.84.985 1.215.06.075.15.075.209.015.373-.39.731-.81 1.045-1.245a.172.172 0 00-.03-.24c-.776-.66-1.403-1.455-1.85-2.355-.045-.09-.015-.165.09-.195 1.164-.315 2.24-.885 3.164-1.68.075-.06.164-.045.209.03.299.435.627.84.97 1.215.06.075.15.075.209.015.388-.39.746-.81 1.06-1.245a.183.183 0 00-.03-.255c-.716-.585-1.313-1.29-1.761-2.1-.045-.09 0-.165.09-.18.985-.24 1.91-.66 2.747-1.23.09-.06.164-.03.209.06.298.54.657 1.035 1.03 1.5.06.09.15.09.21.015.358-.42.686-.87.97-1.335a.184.184 0 00-.045-.255c-.537-.51-1.015-1.095-1.388-1.755z"/></svg>
-                                    Docker
-                                </div>
-                                <div class="tech-tag inset-border" title="Kubernetes Orchestration">
-                                    <!-- K8s Wheel Icon -->
-                                    <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M12 0L2.3 4v16L12 24l9.7-4V4L12 0zm7.7 5.7L13 9v6l6.7 3.3V5.7zm-2 1.3v8.6l-4.7-2.3V7.7l4.7-2.3zM4.3 5.7L11 9v6l-6.7 3.3V5.7zm2 1.3v8.6l4.7-2.3V7.7L6.3 7zm5.7-4.4L18 5.7 12 8.7 6 5.7l6-3.1z"/></svg>
-                                    Kubernetes
-                                </div>
-                                <div class="tech-tag inset-border" title="Terraform IaC">
-                                    <!-- Terraform Block Icon -->
-                                    <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M14.6 0H1.6c-.9 0-1.6.7-1.6 1.6v20.8C0 23.3.7 24 1.6 24h13c.9 0 1.6-.7 1.6-1.6V1.6c0-.9-.7-1.6-1.6-1.6zm-2 2H10v6h2.6V2zm-4.6 0H5.4v6h2.6V2zM12.6 10H10v6h2.6v-6zm-4.6 0H5.4v6h2.6v-6zm4.6 8H10v4h2.6v-4zM8 18H5.4v4H8v-4zm14.4-18H17v8h5.4c.9 0 1.6-.7 1.6-1.6V1.6c0-.9-.7-1.6-1.6-1.6zm-2 2v4H19V2h1.4zM22.4 10H17v8h5.4c.9 0 1.6-.7 1.6-1.6v-4.8c0-.9-.7-1.6-1.6-1.6zm-2 2v4H19v-4h1.4zM22.4 20H17v4h5.4c.9 0 1.6-.7 1.6-1.6v-.8c0-.9-.7-1.6-1.6-1.6zm-2 2v-1.4H19V22h1.4z"/></svg>
-                                    Terraform
-                                </div>
-                                <div class="tech-tag inset-border" title="PowerShell Scripting">
-                                    <!-- Terminal Shell Icon -->
-                                    <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M2.3 4h19.4C22.9 4 24 5.1 24 6.3v11.4c0 1.2-1.1 2.3-2.3 2.3H2.3C1.1 20 0 18.9 0 17.7V6.3C0 5.1 1.1 4 2.3 4zm5.5 8L4 9.2v1.5L6.5 12 4 13.3v1.5L7.8 12zm8.4 2H9.3v1.5h6.9V14z"/></svg>
-                                    PowerShell
-                                </div>
-                                <div class="tech-tag inset-border" title="AWS & Azure Clouds">
-                                    <!-- Cloud Base Icon -->
-                                    <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M19.35 10.04A7.49 7.49 0 0 0 12 4C9.11 4 6.6 5.64 5.35 8.04A5.994 5.994 0 0 0 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96z"/></svg>
-                                    AWS / Azure
-                                </div>
+                                <div class="tech-tag inset-border">Linux</div>
+                                <div class="tech-tag inset-border">Windows Server</div>
+                                <div class="tech-tag inset-border">Docker</div>
+                                <div class="tech-tag inset-border">Kubernetes</div>
+                                <div class="tech-tag inset-border">Terraform</div>
+                                <div class="tech-tag inset-border">GitHub Actions</div>
+                                <div class="tech-tag inset-border">Grafana</div>
+                                <div class="tech-tag inset-border">Zabbix</div>
+                                <div class="tech-tag inset-border">AWS</div>
+                                <div class="tech-tag inset-border">Azure</div>
+                                <div class="tech-tag inset-border">PowerShell</div>
+                                <div class="tech-tag inset-border">Bash</div>
+                                <div class="tech-tag inset-border">Proxmox VE</div>
+                                <div class="tech-tag inset-border">Veeam</div>
+                                <div class="tech-tag inset-border">Entra ID</div>
+                                <div class="tech-tag inset-border">PostgreSQL</div>
+                                <div class="tech-tag inset-border">MySQL</div>
                             </div>
                         </div>
                     </div>
@@ -145,47 +135,85 @@ Engenheiro de Software em formação. Focado em automatizar infraestruturas, orq
                     <!-- Right Column: Navigation & Project folders -->
                     <div class="links-panel">
                         
+                        <!-- Resume Group -->
+                        <div class="section-group">
+                            <div class="section-title outset-border">
+                                <img src="icons/MyDocuments.png" alt="" style="width:16px; height:16px;">
+                                Currículo
+                            </div>
+                            <div class="grid-links two-cols">
+                                <button type="button" class="xp-btn-link outset-border" onclick="openAppWindow('experience-window')">
+                                    <img src="icons/MyDocuments.png" alt="" style="width:24px; height:24px;">
+                                    <span class="btn-details">
+                                        <span>Experiência profissional</span>
+                                        <span class="btn-subtitle">Onde trabalhei e o que fiz.</span>
+                                    </span>
+                                </button>
+                                <a href="Curriculo_Francisco_Correa_Junior.pdf" target="_blank" rel="noopener" class="xp-btn-link outset-border" onclick="playSystemSound('click')">
+                                    <img src="icons/Notepad.png" alt="" style="width:24px; height:24px;">
+                                    <span class="btn-details">
+                                        <span>Currículo em PDF</span>
+                                        <span class="btn-subtitle">Abrir ou baixar a versão completa.</span>
+                                    </span>
+                                </a>
+                            </div>
+                        </div>
+                        
                         <!-- Projects Group -->
                         <div class="section-group">
                             <div class="section-title outset-border">
                                 <img src="icons/FolderClosed.png" alt="" style="width:16px; height:16px;">
-                                Projetos DevOps & Automatizações
+                                Projetos
                             </div>
-                            <div class="grid-links">
-                                <!-- Project 1 -->
-                                <a href="https://github.com/Franciscoafcj/ad-user-creator-main" target="_blank" class="xp-btn-link outset-border" onclick="playSystemSound('click')">
-                                    <img src="icons/FolderClosed.png" alt="" style="width:24px; height:24px;">
-                                    <div class="btn-details">
-                                        <div>AD User Creator (Full-Stack)</div>
-                                        <div class="btn-subtitle">Gestão de AD via PowerShell e interface Web JS.</div>
-                                    </div>
-                                </a>
-                                
-                                <!-- Project 2 -->
-                                <a href="https://github.com/Franciscoafcj/terraform-azure-dev-environment" target="_blank" class="xp-btn-link outset-border" onclick="playSystemSound('click')">
-                                    <img src="icons/NetworkConnections.png" alt="" style="width:24px; height:24px;">
-                                    <div class="btn-details">
-                                        <div>Terraform Azure Dev Env</div>
-                                        <div class="btn-subtitle">IaC para provisionamento automático de VM Linux & Docker na Azure.</div>
-                                    </div>
-                                </a>
-                                
-                                <!-- Project 3 -->
-                                <a href="https://github.com/Franciscoafcj/PROJETO-kubernetes-1" target="_blank" class="xp-btn-link outset-border" onclick="playSystemSound('click')">
+                            <div class="grid-links two-cols">
+                                <button type="button" class="xp-btn-link outset-border" onclick="openAppWindow('nomavet-window')">
+                                    <img src="icons/FolderOpened.png" alt="" style="width:24px; height:24px;">
+                                    <span class="btn-details">
+                                        <span>NomaVet</span>
+                                        <span class="btn-subtitle">Sistema de gestão para clínicas veterinárias. Veja as telas.</span>
+                                    </span>
+                                </button>
+                                <button type="button" class="xp-btn-link outset-border" onclick="openAppWindow('cctv-window')">
                                     <img src="icons/SystemProperties.png" alt="" style="width:24px; height:24px;">
-                                    <div class="btn-details">
-                                        <div>Cluster Kubernetes</div>
-                                        <div class="btn-subtitle">Manifestos estruturados K8s para orquestração de microsserviços.</div>
-                                    </div>
+                                    <span class="btn-details">
+                                        <span>Observabilidade de câmeras</span>
+                                        <span class="btn-subtitle">Grafana e Zabbix para mais de 400 câmeras.</span>
+                                    </span>
+                                </button>
+                                <a href="https://github.com/Franciscoafcj/terraform-azure-dev-environment" target="_blank" rel="noopener" class="xp-btn-link outset-border" onclick="playSystemSound('click')">
+                                    <img src="icons/NetworkConnections.png" alt="" style="width:24px; height:24px;">
+                                    <span class="btn-details">
+                                        <span>Terraform Azure Dev Env</span>
+                                        <span class="btn-subtitle">VM Linux com Docker na Azure, com testes no GitHub Actions.</span>
+                                    </span>
                                 </a>
-                                
-                                <!-- Project 4 -->
-                                <a href="https://github.com/Franciscoafcj/AD-Monitor-Blocked-Users" target="_blank" class="xp-btn-link outset-border" onclick="playSystemSound('click')">
+                                <a href="https://github.com/Franciscoafcj/PROJETO-kubernetes-1" target="_blank" rel="noopener" class="xp-btn-link outset-border" onclick="playSystemSound('click')">
+                                    <img src="icons/ControlPanel.png" alt="" style="width:24px; height:24px;">
+                                    <span class="btn-details">
+                                        <span>Cluster Kubernetes (K3s)</span>
+                                        <span class="btn-subtitle">Aplicação PHP e MySQL em dois nós, com volume persistente.</span>
+                                    </span>
+                                </a>
+                                <a href="https://github.com/Franciscoafcj/ad-user-creator-main" target="_blank" rel="noopener" class="xp-btn-link outset-border" onclick="playSystemSound('click')">
+                                    <img src="icons/FolderClosed.png" alt="" style="width:24px; height:24px;">
+                                    <span class="btn-details">
+                                        <span>AD User Creator</span>
+                                        <span class="btn-subtitle">Criação de usuários do Active Directory pelo navegador.</span>
+                                    </span>
+                                </a>
+                                <a href="https://github.com/Franciscoafcj/AD-Monitor-Blocked-Users" target="_blank" rel="noopener" class="xp-btn-link outset-border" onclick="playSystemSound('click')">
                                     <img src="icons/CommandPrompt.png" alt="" style="width:24px; height:24px;">
-                                    <div class="btn-details">
-                                        <div>AD Lockout Monitor</div>
-                                        <div class="btn-subtitle">Script PowerShell assíncrono e monitoramento ativo de bloqueios.</div>
-                                    </div>
+                                    <span class="btn-details">
+                                        <span>AD Lockout Monitor</span>
+                                        <span class="btn-subtitle">Detecta contas bloqueadas e mostra de onde veio o bloqueio.</span>
+                                    </span>
+                                </a>
+                                <a href="https://franciscoafcj.github.io/lpic1-simulator/" target="_blank" rel="noopener" class="xp-btn-link outset-border" onclick="playSystemSound('click')">
+                                    <img src="icons/HelpandSupport.png" alt="" style="width:24px; height:24px;">
+                                    <span class="btn-details">
+                                        <span>Simulador LPIC-1</span>
+                                        <span class="btn-subtitle">Treino para a prova de Linux, no navegador.</span>
+                                    </span>
                                 </a>
                             </div>
                         </div>
@@ -194,9 +222,9 @@ Engenheiro de Software em formação. Focado em automatizar infraestruturas, orq
                         <div class="section-group">
                             <div class="section-title outset-border">
                                 <img src="icons/NetworkConnections.png" alt="" style="width:16px; height:16px;">
-                                Canais de Contato / Conexões
+                                Contato
                             </div>
-                            <div class="grid-links">
+                            <div class="grid-links three-cols">
                                 <!-- LinkedIn -->
                                 <a href="https://www.linkedin.com/in/franciscoafcj/" target="_blank" class="xp-btn-link outset-border" onclick="playSystemSound('click')">
                                     <!-- LinkedIn Pixel Icon -->
@@ -208,7 +236,7 @@ Engenheiro de Software em formação. Focado em automatizar infraestruturas, orq
                                     </svg>
                                     <div class="btn-details">
                                         <div>LinkedIn</div>
-                                        <div class="btn-subtitle">Conecte-se profissionalmente no meu perfil.</div>
+                                        <div class="btn-subtitle">Meu perfil profissional.</div>
                                     </div>
                                 </a>
                                 
@@ -221,7 +249,7 @@ Engenheiro de Software em formação. Focado em automatizar infraestruturas, orq
                                     </svg>
                                     <div class="btn-details">
                                         <div>GitHub</div>
-                                        <div class="btn-subtitle">Veja meus repositórios de código e infraestrutura.</div>
+                                        <div class="btn-subtitle">Meus repositórios.</div>
                                     </div>
                                 </a>
                                 
@@ -235,8 +263,8 @@ Engenheiro de Software em formação. Focado em automatizar infraestruturas, orq
                                         <line x1="29" y1="25" x2="20" y2="16" stroke="#8c6a08" stroke-width="2"/>
                                     </svg>
                                     <div class="btn-details">
-                                        <div>franciscoafcj@gmail.com</div>
-                                        <div class="btn-subtitle">Envie uma mensagem direta por e-mail.</div>
+                                        <div>E-mail</div>
+                                        <div class="btn-subtitle">franciscoafcj@gmail.com</div>
                                     </div>
                                 </a>
                             </div>
@@ -248,13 +276,129 @@ Engenheiro de Software em formação. Focado em automatizar infraestruturas, orq
             
         </div>
 
+        <div class="window app-window" id="experience-window" data-title="Experiência profissional" data-icon="icons/MyDocuments.png" role="dialog" aria-label="Experiência profissional">
+            <div class="window-titlebar">
+                <div class="window-title">
+                    <img src="icons/MyDocuments.png" alt="" style="width:16px; height:16px;">
+                    Experiência profissional
+                </div>
+                <div class="window-controls">
+                    <button class="win-btn btn-minimize" onclick="minimizeAppWindow('experience-window')" title="Minimizar" aria-label="Minimizar"></button>
+                    <button class="win-btn btn-close" onclick="closeAppWindow('experience-window')" title="Fechar" aria-label="Fechar"></button>
+                </div>
+            </div>
+            <div class="window-body doc-body">
+                <p class="doc-lead"><a href="Curriculo_Francisco_Correa_Junior.pdf" target="_blank" rel="noopener">Abrir o currículo em PDF</a></p>
+                <section class="job outset-border">
+                    <h2>Técnico de Informática</h2>
+                    <p class="job-meta">Autônomo, Grande Florianópolis · dez/2026 até hoje</p>
+                    <ul>
+                        <li>Manutenção, formatação e troca de peças de computadores para empresas e pessoas físicas.</li>
+                    </ul>
+                </section>
+                <section class="job outset-border">
+                    <h2>Técnico de Infraestrutura de TI Júnior</h2>
+                    <p class="job-meta">Orsegups · fev/2026 a nov/2026</p>
+                    <ul>
+                        <li><b>Monitoramento:</b> acompanhei servidores, sistemas e aplicações na AWS pelo Grafana e tratei incidentes no Jira, da triagem à causa raiz.</li>
+                        <li><b>Ambiente de homologação:</b> montei Zabbix 7, Grafana, PostgreSQL e Nginx em uma VM Ubuntu no Proxmox VE.</li>
+                        <li><b>Backup:</b> fiz testes periódicos de recuperação de desastre com Veeam, seguindo a ISO 27001, e restaurei bancos SQL Server.</li>
+                        <li><b>Automação:</b> escrevi scripts em PowerShell com Microsoft Graph para distribuir licenças e grupos em lote.</li>
+                        <li><b>Linux, redes e segurança:</b> apoiei a administração de servidores CentOS e Red Hat, DNS com DNSSEC, certificados, Wi-Fi UniFi e Microsoft Entra ID.</li>
+                    </ul>
+                </section>
+                <section class="job outset-border">
+                    <h2>Técnico de Suporte em TI I</h2>
+                    <p class="job-meta">ZOOMtecnologia, em atendimento ao TRE-SP · ago/2024 a out/2025</p>
+                    <ul>
+                        <li>Suporte remoto aos usuários do tribunal: sistemas operacionais, ODIN, SEI e certificados digitais.</li>
+                        <li>Encaminhamento de chamados às áreas responsáveis.</li>
+                    </ul>
+                </section>
+                <section class="job outset-border">
+                    <h2>Técnico de Suporte em TI</h2>
+                    <p class="job-meta">Pessoalize · jan/2024 a jul/2024</p>
+                    <ul>
+                        <li>Primeiro atendimento remoto: hardware, conectividade e rede, com registro dos chamados até a solução.</li>
+                    </ul>
+                </section>
+                <section class="job outset-border">
+                    <h2>Estagiário de Pós-Vendas (Telecom)</h2>
+                    <p class="job-meta">Intelbras · dez/2020 a mar/2022</p>
+                    <ul>
+                        <li>Homologação de telefones IP, centrais telefônicas e rádios comunicadores.</li>
+                        <li>Escrita de guias e manuais publicados na wiki oficial.</li>
+                    </ul>
+                </section>
+                <section class="job outset-border">
+                    <h2>Estagiário de TI</h2>
+                    <p class="job-meta">Prefeitura de São José, SC · dez/2019 a dez/2020</p>
+                    <ul>
+                        <li>Manutenção de computadores e suporte aos servidores públicos.</li>
+                    </ul>
+                </section>
+            </div>
+        </div>
+
+        <div class="window app-window" id="nomavet-window" data-title="NomaVet" data-icon="icons/FolderOpened.png" role="dialog" aria-label="NomaVet">
+            <div class="window-titlebar">
+                <div class="window-title">
+                    <img src="icons/FolderOpened.png" alt="" style="width:16px; height:16px;">
+                    NomaVet
+                </div>
+                <div class="window-controls">
+                    <button class="win-btn btn-minimize" onclick="minimizeAppWindow('nomavet-window')" title="Minimizar" aria-label="Minimizar"></button>
+                    <button class="win-btn btn-close" onclick="closeAppWindow('nomavet-window')" title="Fechar" aria-label="Fechar"></button>
+                </div>
+            </div>
+            <div class="window-body doc-body">
+                <p class="doc-lead">Sistema de gestão para clínicas veterinárias e para veterinários que atendem em campo. Reúne agenda, prontuário, estoque, vendas e financeiro.</p>
+                <figure class="shot inset-border"><img src="projetos/nomavet-erp.webp" width="1280" height="735" loading="lazy" alt="Tela do NomaVet com os módulos de vendas e caixa, compras e estoque, financeiro e relatórios"></figure>
+                <figure class="shot inset-border"><img src="projetos/nomavet-login.webp" width="1248" height="650" loading="lazy" alt="Tela de entrada do NomaVet"></figure>
+                <h2>O que tem por trás</h2>
+                <ul>
+                    <li><b>Dados separados por empresa:</b> as regras de acesso ficam no próprio banco (Row Level Security no PostgreSQL).</li>
+                    <li><b>Entrega contínua:</b> o GitHub Actions confere tipos, build e mais de 4 mil testes automatizados.</li>
+                    <li><b>Banco versionado:</b> mais de 90 migrations, cada uma com o caminho de volta.</li>
+                    <li><b>Agentes de IA no desenvolvimento:</b> coordenei Claude, Codex e Gemini em fila, com um agente de segurança revisando cada entrega.</li>
+                </ul>
+                <p><b>Tecnologias:</b> Next.js 15, React 19, TypeScript, Supabase, Docker e Vitest.</p>
+                <p><b>Situação:</b> em desenvolvimento, funcionando em ambiente local. O código é privado; posso apresentá-lo em uma conversa. As telas usam dados fictícios.</p>
+            </div>
+        </div>
+
+        <div class="window app-window" id="cctv-window" data-title="Observabilidade de câmeras" data-icon="icons/SystemProperties.png" role="dialog" aria-label="Observabilidade de câmeras">
+            <div class="window-titlebar">
+                <div class="window-title">
+                    <img src="icons/SystemProperties.png" alt="" style="width:16px; height:16px;">
+                    Observabilidade de câmeras
+                </div>
+                <div class="window-controls">
+                    <button class="win-btn btn-minimize" onclick="minimizeAppWindow('cctv-window')" title="Minimizar" aria-label="Minimizar"></button>
+                    <button class="win-btn btn-close" onclick="closeAppWindow('cctv-window')" title="Fechar" aria-label="Fechar"></button>
+                </div>
+            </div>
+            <div class="window-body doc-body">
+                <p class="doc-lead">Painel para acompanhar mais de 400 câmeras de um ambiente crítico e conferir se as gravações eram guardadas pelo prazo exigido em contrato. Projeto feito na Orsegups.</p>
+                <h2>O que fiz</h2>
+                <ul>
+                    <li><b>Painéis no Grafana</b> ligados ao MySQL e ao Zabbix, com a situação de câmeras e gravadores.</li>
+                    <li><b>Consultas SQL</b> com CTEs e funções de janela para calcular o tempo de retenção dos vídeos.</li>
+                    <li><b>Correção de rede no Docker:</b> a rede interna dos contêineres conflitava com a rede física e impedia o Zabbix de alcançar os gravadores. Refiz o roteamento.</li>
+                    <li><b>Checagens de disponibilidade</b> por ICMP e pela porta de vídeo RTSP.</li>
+                </ul>
+                <p><b>Tecnologias:</b> Grafana 13, Zabbix, MySQL e Docker.</p>
+                <p>O cliente e os detalhes da rede foram omitidos por confidencialidade.</p>
+            </div>
+        </div>
+
         <!-- Start Menu Popup -->
         <div class="start-menu" id="start-menu" role="navigation" aria-label="Menu Iniciar">
             <div class="start-menu-header">
                 <div class="start-menu-avatar">
                     <img src="profile.png" alt="Francisco Junior">
                 </div>
-                <div class="start-menu-user">Francisco Junior (SRE)</div>
+                <div class="start-menu-user">Francisco Junior</div>
             </div>
             
             <div class="start-menu-body">
@@ -269,6 +413,16 @@ Engenheiro de Software em formação. Focado em automatizar infraestruturas, orq
                     <a class="start-menu-item" onclick="focusNotepad(); toggleStartMenu()">
                         <img src="icons/Notepad.png" alt="" style="width:18px; height:18px;">
                         <span>Bloco de Notas (bio.txt)</span>
+                    </a>
+                    
+                    <a class="start-menu-item" onclick="openAppWindow('experience-window'); toggleStartMenu()">
+                        <img src="icons/MyDocuments.png" alt="" style="width:18px; height:18px;">
+                        <span>Experiência profissional</span>
+                    </a>
+                    
+                    <a href="Curriculo_Francisco_Correa_Junior.pdf" target="_blank" rel="noopener" class="start-menu-item">
+                        <img src="icons/Notepad.png" alt="" style="width:18px; height:18px;">
+                        <span>Currículo em PDF</span>
                     </a>
                     
                     <a href="https://github.com/Franciscoafcj?tab=repositories" target="_blank" class="start-menu-item">
@@ -330,7 +484,7 @@ Engenheiro de Software em formação. Focado em automatizar infraestruturas, orq
             </button>
             
             <!-- Active Tasks running tabs -->
-            <div class="taskbar-tasks">
+            <div class="taskbar-tasks" id="taskbar-tasks">
                 <button class="taskbar-tab active" id="taskbar-tab-window" onclick="toggleMinimizeFromTaskbar()">
                     <img src="icons/CommandPrompt.png" alt="" style="width:14px; height:14px;">
                     <span>Francisco_DevOps.exe</span>
@@ -366,7 +520,7 @@ Engenheiro de Software em formação. Focado em automatizar infraestruturas, orq
             <p style="margin-bottom: 8px;">Dicas de Uso:</p>
             <ul style="margin-left: 15px; margin-bottom: 15px; line-height: 1.4;">
                 <li>Arraste a janela <b>Francisco_DevOps.exe</b> clicando na barra azul.</li>
-                <li>Clique no console CMD e digite <b>help</b> para ver comandos secretos!</li>
+                <li>Abra o ícone <b>Linux</b> e digite <b>help</b> no terminal para ver os comandos.</li>
                 <li>Dê um duplo clique nos ícones do Desktop para reabrir janelas fechadas.</li>
                 <li>Use o menu <b>Iniciar</b> para navegar em links diretos.</li>
             </ul>
@@ -394,7 +548,7 @@ Engenheiro de Software em formação. Focado em automatizar infraestruturas, orq
             </div>
         </div>
 
-        <!-- systemd Boot Console Output -->
+        <!-- Boot Console Output -->
         <div id="boot-console" style="display: none;">
             <div class="console-lines" id="console-lines-container"></div>
         </div>
@@ -635,42 +789,86 @@ Engenheiro de Software em formação. Focado em automatizar infraestruturas, orq
                         <h4 class="font-pink">## Cloud | DevOps | SRE</h4>
                         <p class="font-cyan">----------------------------------------</p>
                         
-                        <h3 class="font-yellow">### Resumo Profissional</h3>
-                        <p>Engenheiro de Software em formação. Focado em automatizar infraestruturas, orquestrar containers e criar soluções resilientes, seguras e altamente escaláveis.</p>
+                        <p><a href="Curriculo_Francisco_Correa_Junior.pdf" target="_blank" rel="noopener" class="font-cyan">[Baixar currículo em PDF]</a></p>
                         
-                        <h3 class="font-yellow">### Habilidades Técnicas</h3>
-                        <ul>
-                            <li><strong class="font-pink">Sistemas Operacionais:</strong> Linux (Artix/Ubuntu/CentOS), Windows Server</li>
-                            <li><strong class="font-pink">Containers & Orquestração:</strong> Docker, Kubernetes</li>
-                            <li><strong class="font-pink">Infraestrutura como Código (IaC):</strong> Terraform</li>
-                            <li><strong class="font-pink">Scripting & Automação:</strong> PowerShell, Bash</li>
-                            <li><strong class="font-pink">Provedores de Nuvem:</strong> Azure, AWS</li>
-                        </ul>
+                        <h3 class="font-yellow">### Resumo</h3>
+                        <p>Trabalho com infraestrutura de TI: servidores Linux e Windows, monitoramento, backup e automação. Busco uma vaga em DevOps, Cloud ou SRE.</p>
                         
-                        <h3 class="font-yellow">### Projetos de Destaque</h3>
+                        <h3 class="font-yellow">### Experiência</h3>
                         <div class="cv-project">
-                            <strong class="font-green">- AD User Creator (Full-Stack)</strong><br>
-                            <span class="btn-subtitle">Gestão automatizada de Active Directory via PowerShell e interface Web JS.</span><br>
-                            <a href="https://github.com/Franciscoafcj/ad-user-creator-main" target="_blank" class="font-cyan">[Link GitHub]</a>
+                            <strong class="font-green">Técnico de Informática</strong><br>
+                            <span class="btn-subtitle">Autônomo · dez/2026 até hoje</span>
+                            <ul><li>Manutenção e formatação de computadores para empresas e pessoas físicas.</li></ul>
                         </div>
                         <div class="cv-project">
-                            <strong class="font-green">- Terraform Azure Dev Environment</strong><br>
-                            <span class="btn-subtitle">IaC para provisionamento automático de VM Linux & Docker na Azure.</span><br>
-                            <a href="https://github.com/Franciscoafcj/terraform-azure-dev-environment" target="_blank" class="font-cyan">[Link GitHub]</a>
+                            <strong class="font-green">Técnico de Infraestrutura de TI Júnior</strong><br>
+                            <span class="btn-subtitle">Orsegups · fev/2026 a nov/2026</span>
+                            <ul><li>Monitoramento com Grafana e tratamento de incidentes no Jira.</li><li>Ambiente de homologação com Zabbix 7, Grafana e PostgreSQL no Proxmox VE.</li><li>Testes de recuperação de desastre com Veeam (ISO 27001).</li><li>Automação com PowerShell e Microsoft Graph.</li></ul>
                         </div>
                         <div class="cv-project">
-                            <strong class="font-green">- Cluster Kubernetes</strong><br>
-                            <span class="btn-subtitle">Manifestos estruturados K8s para orquestração e deploy de microsserviços.</span><br>
-                            <a href="https://github.com/Franciscoafcj/PROJETO-kubernetes-1" target="_blank" class="font-cyan">[Link GitHub]</a>
+                            <strong class="font-green">Técnico de Suporte em TI I</strong><br>
+                            <span class="btn-subtitle">ZOOMtecnologia, em atendimento ao TRE-SP · ago/2024 a out/2025</span>
+                            <ul><li>Suporte remoto: sistemas operacionais, ODIN, SEI e certificados digitais.</li></ul>
                         </div>
                         <div class="cv-project">
-                            <strong class="font-green">- AD Lockout Monitor</strong><br>
-                            <span class="btn-subtitle">Script PowerShell assíncrono para monitoramento ativo de bloqueios de usuários.</span><br>
-                            <a href="https://github.com/Franciscoafcj/AD-Monitor-Blocked-Users" target="_blank" class="font-cyan">[Link GitHub]</a>
+                            <strong class="font-green">Técnico de Suporte em TI</strong><br>
+                            <span class="btn-subtitle">Pessoalize · jan/2024 a jul/2024</span>
+                            <ul><li>Primeiro atendimento remoto a chamados de hardware e rede.</li></ul>
+                        </div>
+                        <div class="cv-project">
+                            <strong class="font-green">Estagiário de Pós-Vendas (Telecom)</strong><br>
+                            <span class="btn-subtitle">Intelbras · dez/2020 a mar/2022</span>
+                            <ul><li>Homologação de telefonia IP e manuais para a wiki oficial.</li></ul>
                         </div>
 
-                        <h3 class="font-yellow">### Acadêmico</h3>
-                        <p>Bacharelado em Engenharia de Software (em andamento)</p>
+                        <h3 class="font-yellow">### Habilidades</h3>
+                        <ul>
+                            <li><strong class="font-pink">Sistemas:</strong> Linux (Ubuntu, CentOS, Red Hat), Windows Server, Proxmox VE</li>
+                            <li><strong class="font-pink">Observabilidade:</strong> Grafana, Zabbix</li>
+                            <li><strong class="font-pink">Contêineres:</strong> Docker, Kubernetes (K3s)</li>
+                            <li><strong class="font-pink">IaC e CI/CD:</strong> Terraform, GitHub Actions, GitLab CI</li>
+                            <li><strong class="font-pink">Nuvem e identidade:</strong> AWS, Azure, Microsoft Entra ID</li>
+                            <li><strong class="font-pink">Automação:</strong> PowerShell, Bash</li>
+                            <li><strong class="font-pink">Dados e backup:</strong> PostgreSQL, MySQL, Veeam</li>
+                        </ul>
+                        
+                        <h3 class="font-yellow">### Projetos</h3>
+                        <div class="cv-project">
+                            <strong class="font-green">NomaVet</strong><br>
+                            <span class="btn-subtitle">Sistema de gestão para clínicas veterinárias, com mais de 4 mil testes automatizados. Código privado.</span>
+                        </div>
+                        <div class="cv-project">
+                            <strong class="font-green">Observabilidade de câmeras</strong><br>
+                            <span class="btn-subtitle">Grafana, Zabbix e SQL para acompanhar mais de 400 câmeras.</span>
+                        </div>
+                        <div class="cv-project">
+                            <strong class="font-green">Terraform Azure Dev Env</strong><br>
+                            <span class="btn-subtitle">VM Linux com Docker na Azure, com testes no GitHub Actions.</span><br>
+                            <a href="https://github.com/Franciscoafcj/terraform-azure-dev-environment" target="_blank" rel="noopener" class="font-cyan">[Abrir]</a>
+                        </div>
+                        <div class="cv-project">
+                            <strong class="font-green">Cluster Kubernetes (K3s)</strong><br>
+                            <span class="btn-subtitle">Aplicação PHP e MySQL em dois nós, com volume persistente.</span><br>
+                            <a href="https://github.com/Franciscoafcj/PROJETO-kubernetes-1" target="_blank" rel="noopener" class="font-cyan">[Abrir]</a>
+                        </div>
+                        <div class="cv-project">
+                            <strong class="font-green">AD User Creator</strong><br>
+                            <span class="btn-subtitle">Criação de usuários do Active Directory pelo navegador.</span><br>
+                            <a href="https://github.com/Franciscoafcj/ad-user-creator-main" target="_blank" rel="noopener" class="font-cyan">[Abrir]</a>
+                        </div>
+                        <div class="cv-project">
+                            <strong class="font-green">AD Lockout Monitor</strong><br>
+                            <span class="btn-subtitle">Detecta contas bloqueadas e mostra de onde veio o bloqueio.</span><br>
+                            <a href="https://github.com/Franciscoafcj/AD-Monitor-Blocked-Users" target="_blank" rel="noopener" class="font-cyan">[Abrir]</a>
+                        </div>
+                        <div class="cv-project">
+                            <strong class="font-green">Simulador LPIC-1</strong><br>
+                            <span class="btn-subtitle">Treino para a prova de Linux, no navegador.</span><br>
+                            <a href="https://franciscoafcj.github.io/lpic1-simulator/" target="_blank" rel="noopener" class="font-cyan">[Abrir]</a>
+                        </div>
+
+                        <h3 class="font-yellow">### Formação</h3>
+                        <p>Bacharelado em Engenharia de Software, UniFatecie (dez/2026)</p>
                     </div>
                 </div>
 
@@ -785,38 +983,87 @@ Engenheiro de Software em formação. Focado em automatizar infraestruturas, orq
             }
         }
 
-        // Window Draggable Logic (Desktop Only)
+        // Janelas arrastáveis (somente em telas maiores)
         const mainWindow = document.getElementById('main-window');
-        const titleBar = document.getElementById('window-titlebar');
-        
-        let isDragging = false;
-        let startX, startY;
-        let initialX, initialY;
 
-        titleBar.addEventListener('mousedown', (e) => {
-            if (window.innerWidth <= 768 || mainWindow.classList.contains('maximized')) return;
-            isDragging = true;
-            startX = e.clientX;
-            startY = e.clientY;
-            initialX = mainWindow.offsetLeft;
-            initialY = mainWindow.offsetTop;
-            document.addEventListener('mousemove', dragWindow);
-            document.addEventListener('mouseup', stopDragWindow);
-            playSystemSound('click');
-        });
-
-        function dragWindow(e) {
-            if (!isDragging) return;
-            const dx = e.clientX - startX;
-            const dy = e.clientY - startY;
-            mainWindow.style.left = `${initialX + dx}px`;
-            mainWindow.style.top = `${initialY + dy}px`;
+        // Traz a janela para frente, sem passar do menu Iniciar (90)
+        function focusWindow(win) {
+            const wins = [...document.querySelectorAll('.desktop > .window')];
+            wins.sort((a, b) => (+a.style.zIndex || 50) - (+b.style.zIndex || 50));
+            wins.splice(wins.indexOf(win), 1);
+            wins.push(win);
+            wins.forEach((w, i) => { w.style.zIndex = 50 + i; });
         }
 
-        function stopDragWindow() {
-            isDragging = false;
-            document.removeEventListener('mousemove', dragWindow);
-            document.removeEventListener('mouseup', stopDragWindow);
+        function makeDraggable(win) {
+            const bar = win.querySelector('.window-titlebar');
+            win.addEventListener('mousedown', () => focusWindow(win));
+            bar.addEventListener('mousedown', (e) => {
+                if (e.target.closest('.win-btn') || window.innerWidth <= 768 || win.classList.contains('maximized')) return;
+                const startX = e.clientX, startY = e.clientY;
+                const initialX = win.offsetLeft, initialY = win.offsetTop;
+                const move = (ev) => {
+                    win.style.left = `${initialX + ev.clientX - startX}px`;
+                    win.style.top = `${Math.max(0, initialY + ev.clientY - startY)}px`;
+                };
+                const stop = () => {
+                    document.removeEventListener('mousemove', move);
+                    document.removeEventListener('mouseup', stop);
+                };
+                document.addEventListener('mousemove', move);
+                document.addEventListener('mouseup', stop);
+                playSystemSound('click');
+            });
+        }
+        document.querySelectorAll('.desktop > .window').forEach(makeDraggable);
+
+        // Janelas de conteúdo: Experiência, NomaVet e Observabilidade
+        function getAppTab(id) {
+            let tab = document.getElementById('tab-' + id);
+            if (!tab) {
+                const win = document.getElementById(id);
+                tab = document.createElement('button');
+                tab.id = 'tab-' + id;
+                tab.className = 'taskbar-tab';
+                tab.innerHTML = '<img alt=""><span></span>';
+                tab.querySelector('img').src = win.dataset.icon;
+                tab.querySelector('span').textContent = win.dataset.title;
+                tab.onclick = () => win.classList.contains('open') ? minimizeAppWindow(id) : openAppWindow(id);
+                document.getElementById('taskbar-tasks').appendChild(tab);
+            }
+            return tab;
+        }
+
+        function openAppWindow(id) {
+            const win = document.getElementById(id);
+            win.classList.add('open');
+            focusWindow(win);
+            const tab = getAppTab(id);
+            tab.classList.add('active');
+            tab.classList.remove('minimized');
+            playSystemSound('navigation');
+            if (window.innerWidth <= 768) win.scrollIntoView({ block: 'start' });
+        }
+
+        function minimizeAppWindow(id) {
+            document.getElementById(id).classList.remove('open');
+            const tab = getAppTab(id);
+            tab.classList.remove('active');
+            tab.classList.add('minimized');
+            playSystemSound('navigation');
+            backToMainOnMobile();
+        }
+
+        function closeAppWindow(id) {
+            document.getElementById(id).classList.remove('open');
+            getAppTab(id).remove();
+            playSystemSound('click');
+            backToMainOnMobile();
+        }
+
+        // No celular as janelas ficam empilhadas: ao fechar, volta para a principal
+        function backToMainOnMobile() {
+            if (window.innerWidth <= 768) mainWindow.scrollIntoView({ block: 'start' });
         }
 
         // Window Control Functions
@@ -836,8 +1083,8 @@ Engenheiro de Software em formação. Focado em automatizar infraestruturas, orq
                 mainWindow.style.top = '0';
                 mainWindow.style.left = '0';
             } else {
-                mainWindow.style.top = '8%';
-                mainWindow.style.left = '20%';
+                mainWindow.style.top = '';
+                mainWindow.style.left = '';
             }
             playSystemSound('navigation');
         }
@@ -851,6 +1098,7 @@ Engenheiro de Software em formação. Focado em automatizar infraestruturas, orq
         function openWindow() {
             mainWindow.style.display = 'flex';
             mainWindow.classList.remove('minimized');
+            focusWindow(mainWindow);
             const tab = document.getElementById('taskbar-tab-window');
             tab.style.display = 'flex';
             tab.classList.add('active');
@@ -1059,7 +1307,7 @@ Engenheiro de Software em formação. Focado em automatizar infraestruturas, orq
             playSystemSound('navigation');
             // Hide windows
             document.getElementById('xp-system-wrapper').style.display = 'none';
-            document.getElementById('help-modal').style.display = 'none';
+            document.getElementById('help-modal').classList.remove('open');
             
             // Show boot screen
             document.getElementById('boot-screen-wrapper').style.display = 'flex';
@@ -1105,51 +1353,54 @@ Engenheiro de Software em formação. Focado em automatizar infraestruturas, orq
             }
         }
 
-        // systemd startup logs lines (from user screenshot)
-        const systemdStartupLogs = [
-            "Starting version 249.2-1-artix",
-            ":: mounting /dev/disk/by-uuid/0868ca58-6212-404b-91d8-b512c612c58a on real root",
-            "[  OK  ] Started Apply Kernel Variables.",
-            "[  OK  ] Mounted Kernel Debug File System.",
-            "[  OK  ] Mounted Huge Pages File System.",
-            "[  OK  ] Mounted POSIX Message Queue File System.",
-            "[  OK  ] Started Read and set NIS domainname from /etc/sysconfig/network.",
-            "[  OK  ] Activated swap /dev/mapper/cl-swap.",
-            "[  OK  ] Reached target Swap.",
-            "[  OK  ] Started Remount Root and Kernel File Systems.",
-            "Starting Flush Journal to Persistent Storage...",
-            "Starting Load/Save Random Seed...",
-            "Starting Create Static Device Nodes in /dev...",
-            "[  OK  ] Started Load/Save Random Seed.",
-            "[  OK  ] Started Flush Journal to Persistent Storage.",
-            "[  OK  ] Started Setup Virtual Console.",
-            "[  OK  ] Started Create Static Device Nodes in /dev.",
-            "Starting udev Kernel Device Manager...",
-            "[  OK  ] Started udev Kernel Device Manager.",
-            "[  OK  ] Created slice system-lvm2\\x2dpvscan.slice.",
-            "Starting LVM event activation on device 8:2...",
-            "[  OK  ] Started Monitoring of LVM2 mirrors, snapshots etc. using dmeventd or progress polling.",
-            "[  OK  ] Reached target Local File Systems (Pre).",
-            "Starting File System Check on /dev/disk/by-uuid/0868ca58-6212-404b-91d8-b512c612c58a...",
-            "[  OK  ] Started LVM event activation on device 8:2.",
-            "[  OK  ] Started File System Check on /dev/disk/by-uuid/0868ca58-6212-404b-91d8-b512c612c58a.",
-            "Mounting /boot...",
-            "[  OK  ] Mounted /boot.",
-            "[  OK  ] Reached target Local File Systems.",
-            "Starting Import network configuration from initramfs...",
-            "Starting Tell Plymouth To Write Out Runtime Data...",
-            "Starting Restore /run/initramfs on shutdown...",
-            "[  OK  ] Started Restore /run/initramfs on shutdown.",
-            "[  OK  ] Started Tell Plymouth To Write Out Runtime Data.",
-            "[  OK  ] Started Import network configuration from initramfs.",
-            "Starting Create Volatile Files and Directories...",
-            "[  OK  ] Started Create Volatile Files and Directories.",
-            "Starting Security Auditing Service...",
-            "[  OK  ] Started Security Auditing Service.",
-            "[  OK  ] Reached target Multi-User System.",
-            "[  OK  ] Reached target Graphical Interface.",
-            "Starting Sway Tiling Window Manager..."
+        // Mensagens de boot no estilo OpenRC: o Artix Linux não usa systemd
+        const openrcStartupLogs = [
+            "OpenRC is starting up Artix Linux (x86_64)",
+            "* Mounting /proc ...",
+            "* Mounting /run ...",
+            "* Mounting /sys ...",
+            "* Mounting /dev ...",
+            "* Starting udev ...",
+            "* Generating a rule to create a /dev/root symlink ...",
+            "* Waiting for uevents to be processed ...",
+            "* Loading kernel modules ...",
+            "* Setting system clock using the hardware clock [UTC] ...",
+            "* Checking local filesystems ...",
+            "* Remounting root filesystem read/write ...",
+            "* Activating swap devices ...",
+            "* Mounting local filesystems ...",
+            "* Configuring kernel parameters ...",
+            "* Setting hostname to artix ...",
+            "* Creating user login records ...",
+            "* Starting dbus ...",
+            "* Starting elogind ...",
+            "* Starting NetworkManager ...",
+            "* Starting sshd ...",
+            "* Starting local ...",
+            "Starting Sway ..."
         ];
+
+        // Linhas "* serviço ..." recebem o [ ok ] à direita, como no OpenRC
+        function createConsoleLine(text) {
+            const div = document.createElement('div');
+            div.className = 'console-line';
+            if (text.startsWith('* ')) {
+                div.classList.add('console-service');
+                const star = document.createElement('span');
+                star.className = 'status-ok';
+                star.textContent = '*';
+                const label = document.createElement('span');
+                label.className = 'console-label';
+                label.textContent = text.slice(2);
+                const ok = document.createElement('span');
+                ok.className = 'status-ok';
+                ok.textContent = '[ ok ]';
+                div.append(star, label, ok);
+            } else {
+                div.textContent = text;
+            }
+            return div;
+        }
 
         // Animate console output log lines
         function bootLinuxOS() {
@@ -1161,19 +1412,8 @@ Engenheiro de Software em formação. Focado em automatizar infraestruturas, orq
             let lineIndex = 0;
             
             function printNextLine() {
-                if (lineIndex < systemdStartupLogs.length) {
-                    const text = systemdStartupLogs[lineIndex];
-                    const div = document.createElement('div');
-                    div.className = 'console-line';
-                    
-                    if (text.startsWith('[  OK  ]')) {
-                        div.innerHTML = `<span class="status-ok">[  OK  ]</span>${text.substring(8)}`;
-                    } else if (text.startsWith('Starting ')) {
-                        div.innerHTML = `<span class="status-start">Starting </span>${text.substring(9)}`;
-                    } else {
-                        div.textContent = text;
-                    }
-                    
+                if (lineIndex < openrcStartupLogs.length) {
+                    const div = createConsoleLine(openrcStartupLogs[lineIndex]);
                     linesContainer.appendChild(div);
                     consoleWrapper.scrollTop = consoleWrapper.scrollHeight;
                     lineIndex++;
@@ -1187,7 +1427,8 @@ Engenheiro de Software em formação. Focado em automatizar infraestruturas, orq
                         playLinuxStartup();
                         document.getElementById('boot-screen-wrapper').style.display = 'none';
                         document.getElementById('linux-desktop-wrapper').style.display = 'flex';
-                        focusLinuxTerminal();
+                        // No celular, focar o terminal abriria o teclado e pularia o currículo
+                        if (window.innerWidth > 768) focusLinuxTerminal();
                     }, 500);
                 }
             }
@@ -1211,29 +1452,20 @@ Engenheiro de Software em formação. Focado em automatizar infraestruturas, orq
             linesContainer.innerHTML = '';
             
             const shutdownLogs = [
-                "[  OK  ] Stopped Sway Tiling Window Manager.",
-                "[  OK  ] Stopped Graphical Interface.",
-                "[  OK  ] Stopped Multi-User System.",
-                "[  OK  ] Deactivated swap /dev/mapper/cl-swap.",
-                "[  OK  ] Unmounted /boot.",
-                "[  OK  ] Reached target Unmount All Filesystems.",
-                "[  OK  ] Reached target Shutdown.",
+                "* Stopping local ...",
+                "* Stopping sshd ...",
+                "* Stopping NetworkManager ...",
+                "* Stopping elogind ...",
+                "* Unmounting filesystems ...",
+                "* Deactivating swap devices ...",
+                "* Remounting remaining filesystems read-only ...",
                 "reboot: Restarting system"
             ];
             
             let idx = 0;
             function printShutdownLine() {
                 if (idx < shutdownLogs.length) {
-                    const div = document.createElement('div');
-                    div.className = 'console-line';
-                    const text = shutdownLogs[idx];
-                    
-                    if (text.startsWith('[  OK  ]')) {
-                        div.innerHTML = `<span class="status-ok">[  OK  ]</span>${text.substring(8)}`;
-                    } else {
-                        div.textContent = text;
-                    }
-                    
+                    const div = createConsoleLine(shutdownLogs[idx]);
                     linesContainer.appendChild(div);
                     consoleWrapper.scrollTop = consoleWrapper.scrollHeight;
                     idx++;
@@ -1283,7 +1515,8 @@ Engenheiro de Software em formação. Focado em automatizar infraestruturas, orq
                 
                 // Print command prompt
                 const cmdLine = document.createElement('div');
-                cmdLine.innerHTML = `<span class="terminal-prompt">francisco ~ ($)</span> <span style="color: #fff;">${cmd}</span>`;
+                cmdLine.innerHTML = '<span class="terminal-prompt">francisco ~ ($)</span> <span style="color: #fff;"></span>';
+                cmdLine.lastElementChild.textContent = cmd; // textContent: o que foi digitado nunca vira HTML
                 history.appendChild(cmdLine);
                 
                 // Parse command
@@ -1301,7 +1534,8 @@ Engenheiro de Software em formação. Focado em automatizar infraestruturas, orq
                 } else if (baseCmd === 'help') {
                     response.innerHTML = `Comandos dispon&iacute;veis:<br>
                     <span class="font-pink">neofetch</span> - exibe informa&ccedil;&otilde;es do sistema<br>
-                    <span class="font-pink">cv</span> - mostra o curr&iacute;culo detalhado<br>
+                    <span class="font-pink">cv</span> - mostra o resumo do curr&iacute;culo<br>
+                    <span class="font-pink">experiencia</span> - mostra onde trabalhei<br>
                     <span class="font-pink">ls</span> ou <span class="font-pink">projects</span> - lista reposit&oacute;rios de projetos<br>
                     <span class="font-pink">cowsay [mensagem]</span> - o mascote cow diz algo<br>
                     <span class="font-pink">clear</span> - limpa a tela<br>
@@ -1317,19 +1551,30 @@ Engenheiro de Software em formação. Focado em automatizar infraestruturas, orq
                Terminal: Sway Terminal
 </pre>`;
                 } else if (baseCmd === 'cv' || (baseCmd === 'cat' && args.toLowerCase() === 'cv.md')) {
-                    response.innerHTML = `<div style="padding-left:10px; border-left:1px dashed #5c8cf4; margin: 4px 0;">
+                    response.innerHTML = `<div class="cv-project">
                         <span class="font-green"># FRANCISCO JUNIOR</span><br>
                         <span class="font-pink">## Cloud | DevOps | SRE</span><br>
-                        Focado em automatizar infraestruturas, orquestrar containers e criar soluções resilientes.<br>
-                        <span class="font-yellow">Habilidades:</span> Linux, Docker, K8s, Terraform, PowerShell, Bash, Azure, AWS.<br>
-                        <span class="font-yellow">Acad&ecirc;mico:</span> Engenharia de Software (em andamento)
+                        Infraestrutura de TI: servidores Linux e Windows, monitoramento, backup e automação.<br>
+                        <span class="font-yellow">Habilidades:</span> Linux, Docker, Kubernetes, Terraform, Grafana, Zabbix, Veeam, PowerShell, Bash, AWS, Azure.<br>
+                        <span class="font-yellow">Formação:</span> Engenharia de Software, UniFatecie (dez/2026)<br>
+                        <a href="Curriculo_Francisco_Correa_Junior.pdf" target="_blank" rel="noopener" class="font-cyan">[Currículo em PDF]</a>
                     </div>`;
+                } else if (baseCmd === 'experiencia' || baseCmd === 'experiência') {
+                    response.innerHTML = `<span class="font-yellow">dez/2026 - hoje</span> &nbsp; Autônomo, Técnico de Informática<br>
+                    <span class="font-yellow">fev/2026 - nov/2026</span> Orsegups, Técnico de Infraestrutura de TI Júnior<br>
+                    <span class="font-yellow">ago/2024 - out/2025</span> ZOOMtecnologia (TRE-SP), Técnico de Suporte em TI I<br>
+                    <span class="font-yellow">jan/2024 - jul/2024</span> Pessoalize, Técnico de Suporte em TI<br>
+                    <span class="font-yellow">dez/2020 - mar/2022</span> Intelbras, Estagiário de Pós-Vendas`;
                 } else if (baseCmd === 'ls' || baseCmd === 'projects') {
-                    response.innerHTML = `ad-user-creator-main/ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; PROJETO-kubernetes-1/<br>
-                    terraform-azure-dev-environment/ &nbsp; AD-Monitor-Blocked-Users/<br>
+                    response.innerHTML = `nomavet/<br>
+                    terraform-azure-dev-environment/<br>
+                    PROJETO-kubernetes-1/<br>
+                    ad-user-creator-main/<br>
+                    AD-Monitor-Blocked-Users/<br>
+                    lpic1-simulator/<br>
                     cv.md`;
                 } else if (baseCmd === 'cowsay') {
-                    const msg = args ? args : 'Moo! Francisco DevOps!';
+                    const msg = (args || 'Moo! Francisco DevOps!').replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
                     response.innerHTML = `<pre style="line-height:1.2; font-size:11px; color:#abb2bf;">
  _____________________
 < ${msg} >
@@ -1345,7 +1590,7 @@ Engenheiro de Software em formação. Focado em automatizar infraestruturas, orq
                     input.value = '';
                     return;
                 } else {
-                    response.textContent = `bash: ${baseCmd}: comando n&atilde;o encontrado. Digite 'help' para ajuda.`;
+                    response.textContent = `bash: ${baseCmd}: comando não encontrado. Digite 'help' para ajuda.`;
                 }
                 
                 history.appendChild(response);
